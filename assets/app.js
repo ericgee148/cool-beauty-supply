@@ -63,7 +63,7 @@
   const cats = order.map((k) => data.cats.find((c) => c.key === k)).filter(Boolean);
   const arrow = `<span class="cat__arrow" aria-hidden="true">→</span>`;
   $("[data-cats]").innerHTML = cats.map((c) => {
-    const count = c.count ? `${c.count}${c.count >= 100 ? "+" : ""} ${c.unit || "items"}` : "Shop now";
+    const count = c.count ? `${c.count} ${c.unit || "items"}` : "Shop now";
     if (c.key === "products") {
       return `<a class="cat cat--type cat--wide reveal" href="${SHOP + c.url}">${arrow}
         <span class="cat__big">${c.count}</span><span class="cat__name">Hair care brands, A–Z</span>
