@@ -98,7 +98,8 @@
       $("[data-status-text]", el).textContent = text;
     });
     // Next 7 days starting today, with holidays applied
-    $("[data-hours]").innerHTML = Array.from({ length: 7 }, (_, i) => {
+    const hoursList = $("[data-hours]");
+    if (hoursList) hoursList.innerHTML = Array.from({ length: 7 }, (_, i) => {
       const dt = addDays(date, i), h = hoursOn(dt), name = DAYS[dt.getUTCDay()];
       const label = h.holiday ? `${name} · ${esc(h.holiday.name)}` : i === 0 ? `${name} · Today` : name;
       return `<li class="${i === 0 ? "is-today" : ""} ${h.holiday ? "is-holiday" : ""}"><span>${label}</span><span>${holidayHours(h)}</span></li>`;
@@ -132,7 +133,8 @@
   const order = ["braid", "products", "weave", "human", "crochet", "boho", "lashes", "clip-human", "clip-syn", "appliances", "tools", "bonnets", "durags", "mens", "kids"];
   const cats = order.map((k) => data.cats.find((c) => c.key === k)).filter(Boolean);
   const arrow = `<span class="cat__arrow" aria-hidden="true">→</span>`;
-  $("[data-cats]").innerHTML = cats.map((c) => {
+  const catsEl = $("[data-cats]");
+  if (catsEl) catsEl.innerHTML = cats.map((c) => {
     const count = c.count ? `${c.count} ${c.unit || "items"}` : "Shop now";
     if (c.key === "products") {
       return `<a class="cat cat--type cat--wide reveal" href="${SHOP + c.url}">${arrow}
@@ -146,9 +148,11 @@
       ${img ? `<img src="${img}" alt="" loading="lazy" decoding="async">` : ""}
       <span class="cat__name">${esc(c.name)}</span><span class="cat__count">${count}</span></a>`;
   }).join("");
-  $("[data-footer-cats]").innerHTML = cats.map((c) => `<li><a href="${SHOP + c.url}">${esc(c.name)}</a></li>`).join("");
+  const footCats = $("[data-footer-cats]");
+  if (footCats) footCats.innerHTML = cats.map((c) => `<li><a href="${SHOP + c.url}">${esc(c.name)}</a></li>`).join("");
 
-  /* ---------- Product browser ---------- */
+  /* ---------- Product browser (home page only) ---------- */
+  if ($("[data-grid]")) {
   const PAGE = 24;
   const catName = Object.fromEntries(data.cats.map((c) => [c.key, c.name]));
   // Round-robin across departments so "All" shows a mix, not 20 lashes in a row
@@ -197,8 +201,10 @@
   });
   more.addEventListener("click", () => { state.shown += PAGE; renderGrid(); });
   renderGrid();
+  }
 
-  /* ---------- Brands A–Z ---------- */
+  /* ---------- Brands A–Z (home page only) ---------- */
+  if ($("[data-brands]")) {
   const brandsEl = $("[data-brands]"), brandToggle = $("[data-brands-toggle]");
   $("[data-brand-count]").textContent = data.brands.length;
   function renderBrands(q = "") {
@@ -221,6 +227,7 @@
     renderBrands(q);
   });
   renderBrands();
+  }
 
   /* ---------- Reveal on scroll ---------- */
   const io = "IntersectionObserver" in window && new IntersectionObserver((entries) => {
