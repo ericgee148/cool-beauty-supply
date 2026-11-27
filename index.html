@@ -1,21 +1,223 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cool Beauty Supply</title>
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-           font-family: system-ui, -apple-system, sans-serif; background: #faf7f5; color: #222; }
-    main { text-align: center; padding: 2rem; }
-    h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0 0 .5rem; }
-    p { color: #666; }
-  </style>
+  <title>Cool Beauty Supply · Hair, Lashes & Beauty in Terre Haute</title>
+  <meta name="description" content="Cool Beauty Supply on Wabash Ave in Terre Haute: braiding hair, weave, human hair, crochet, lashes, bonnets, durags, hot tools and 200+ hair care brands. Free local delivery on $25+.">
+  <!-- Dev preview: keep search engines on the live site until launch -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#df3131">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23df3131'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='34' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://static.wixstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <main>
-    <h1>Cool Beauty Supply</h1>
-    <p>New site coming soon.</p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="promo" role="region" aria-label="Store announcements">
+    <div class="promo__track" data-marquee>
+      <span>🎓 Rose-Hulman, Ivy Tech, ISU & SMWC students: 10% off in store with valid ID</span>
+      <span>🚚 Free delivery on $25+ in Terre Haute · 11 AM–6 PM, Mon–Sat</span>
+      <span>✨ If it's not online, it's in the store</span>
+    </div>
+  </div>
+
+  <header class="nav" data-nav>
+    <div class="nav__inner wrap">
+      <a class="logo" href="#top" aria-label="Cool Beauty Supply home">
+        <span class="logo__mark" aria-hidden="true">C</span>
+        <span class="logo__text">Cool Beauty <em>Supply</em></span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Main">
+        <a href="#shop">Shop</a>
+        <a href="#browse">Products</a>
+        <a href="#brands">Brands</a>
+        <a href="#visit">Visit</a>
+        <a href="https://www.coolbeautysupply.org/contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <span class="status" data-status><span class="status__dot"></span><span data-status-text>Checking hours…</span></span>
+        <a class="btn btn--small btn--ink" href="tel:+18122349092">Call</a>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr">Menu</span><span class="burger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">2253 Wabash Ave · Terre Haute, IN</p>
+          <h1 class="hero__title">Your look,<br><span class="hl">fully stocked.</span></h1>
+          <p class="hero__lede">Braids, weave, human hair, lashes, bonnets, hot tools and over 200 hair care brands, all on Wabash Ave. Shop online, stop in, or get it delivered free across Terre Haute.</p>
+          <div class="hero__cta">
+            <a class="btn btn--red" href="#shop">Shop the store <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#visit">Hours & directions</a>
+          </div>
+          <dl class="hero__stats">
+            <div><dt>200+</dt><dd>hair care brands</dd></div>
+            <div><dt>15</dt><dd>departments</dd></div>
+            <div><dt>$25</dt><dd>free local delivery</dd></div>
+          </dl>
+        </div>
+        <div class="hero__art reveal" aria-hidden="true">
+          <figure class="tile tile--a"><img src="https://static.wixstatic.com/media/00df66_e3409bd7b49343109f140264696f08ff~mv2.jpg/v1/fill/w_640,h_800,q_85/file.webp" alt="" width="640" height="800"></figure>
+          <figure class="tile tile--b"><img src="https://static.wixstatic.com/media/00df66_6d907e13daa44c51b5ffbc2a722d07bc~mv2.png/v1/fill/w_520,h_520,q_85/file.webp" alt="" width="520" height="520"></figure>
+          <figure class="tile tile--c"><img src="https://static.wixstatic.com/media/00df66_545f022dc80848889a190984a71608c3~mv2.jpg/v1/fill/w_520,h_520,q_85/file.webp" alt="" width="520" height="520"></figure>
+          <figure class="tile tile--d"><img src="https://static.wixstatic.com/media/00df66_02ce340f355345eaa3c3fff05d2538d2~mv2.jpg/v1/fill/w_520,h_640,q_85/file.webp" alt="" width="520" height="640"></figure>
+          <span class="sticker sticker--1">Braids from <b>$2.99</b></span>
+          <span class="sticker sticker--2">New lashes <b>weekly</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERKS -->
+    <section class="perks wrap" aria-label="Why shop with us">
+      <article class="perk reveal">
+        <span class="perk__icon" aria-hidden="true">🎓</span>
+        <h3>Student discount</h3>
+        <p>10% off in store for Rose-Hulman, Ivy Tech, ISU and SMWC students with a valid ID.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk__icon" aria-hidden="true">🚚</span>
+        <h3>Free local delivery</h3>
+        <p>Orders of $25+ delivered free in Terre Haute, 11 AM–6 PM, Monday through Saturday.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk__icon" aria-hidden="true">🛍️</span>
+        <h3>More in store</h3>
+        <p>Thousands of items on the shelves. If you can't find it online, come see us.</p>
+      </article>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="shop">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Shop by department</p>
+          <h2>Find your thing.</h2>
+        </header>
+        <div class="cats" data-cats></div>
+      </div>
+    </section>
+
+    <!-- PRODUCT BROWSER -->
+    <section class="section section--tint" id="browse">
+      <div class="wrap">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">Shop online</p>
+            <h2>Popular right now.</h2>
+          </div>
+          <label class="search">
+            <span class="sr">Search products</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Search braids, lashes, durags…" data-search autocomplete="off">
+          </label>
+        </header>
+        <div class="chips" role="tablist" aria-label="Filter by department" data-chips></div>
+        <p class="results-note" aria-live="polite" data-results-note></p>
+        <div class="grid" data-grid></div>
+        <div class="more"><button class="btn btn--ghost" data-more hidden>Show more</button></div>
+      </div>
+    </section>
+
+    <!-- BRANDS -->
+    <section class="section" id="brands">
+      <div class="brand-marquee" aria-hidden="true">
+        <div class="brand-marquee__track" data-marquee>
+          <span>Outre</span><span>Bobbi Boss</span><span>Shake-N-Go</span><span>Sensationnel</span><span>RED by Kiss</span><span>i-Envy</span><span>Pink Lemon</span><span>Cantu</span><span>Mielle</span><span>Andis</span>
+        </div>
+      </div>
+      <div class="wrap">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">Hair care A–Z</p>
+            <h2><span data-brand-count>200+</span> brands on our shelves.</h2>
+          </div>
+          <label class="search">
+            <span class="sr">Find a brand</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Find a brand…" data-brand-search autocomplete="off">
+          </label>
+        </header>
+        <div class="brands" data-brands data-collapsed="true"></div>
+        <div class="more"><button class="btn btn--ghost" data-brands-toggle>Show all brands</button></div>
+      </div>
+    </section>
+
+    <!-- DELIVERY BAND -->
+    <section class="band">
+      <div class="wrap band__inner reveal">
+        <div>
+          <p class="eyebrow eyebrow--light">Terre Haute only</p>
+          <h2>Free delivery on orders $25+.</h2>
+          <p>We deliver 11 AM–6 PM, Monday through Saturday (no Sunday deliveries). Orders placed after hours go out the next business day.</p>
+        </div>
+        <a class="btn btn--light" href="#browse">Start an order <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="section" id="visit">
+      <div class="wrap visit">
+        <div class="visit__info reveal">
+          <p class="eyebrow">Come see us</p>
+          <h2>Visit the store.</h2>
+          <address class="visit__addr">
+            2253 Wabash Ave<br>Terre Haute, IN 47807
+          </address>
+          <div class="visit__cta">
+            <a class="btn btn--red" href="https://www.google.com/maps/dir/?api=1&destination=2253+Wabash+Ave+Terre+Haute+IN+47807" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn--ghost" href="tel:+18122349092">(812) 234-9092</a>
+          </div>
+          <div class="hours">
+            <div class="hours__head">
+              <h3>Hours</h3>
+              <span class="status status--lg" data-status><span class="status__dot"></span><span data-status-text></span></span>
+            </div>
+            <ul data-hours></ul>
+          </div>
+        </div>
+        <div class="visit__map reveal">
+          <iframe title="Map showing Cool Beauty Supply at 2253 Wabash Ave, Terre Haute" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=2253%20Wabash%20Ave%2C%20Terre%20Haute%2C%20IN%2047807&z=15&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <a class="logo logo--light" href="#top"><span class="logo__mark" aria-hidden="true">C</span><span class="logo__text">Cool Beauty <em>Supply</em></span></a>
+        <p class="footer__tag">Terre Haute's neighborhood beauty supply.</p>
+        <p>2253 Wabash Ave, Terre Haute, IN 47807<br><a href="tel:+18122349092">(812) 234-9092</a></p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul class="footer__links" data-footer-cats></ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul class="footer__links">
+          <li><a href="https://www.coolbeautysupply.org/contact">Contact us</a></li>
+          <li><a href="#visit">Hours & directions</a></li>
+          <li><a href="https://www.coolbeautysupply.org/privacy-policy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__base">© <span data-year></span> Cool Beauty Supply</div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>
