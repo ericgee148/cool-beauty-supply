@@ -10,6 +10,7 @@ sub-section, and the list of brands whose page it appeared on.
 """
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,15 +47,21 @@ def main(raw_path):
             if c["sub"] and "sub" not in q and q["dept"] == c["key"]:
                 q["sub"] = c["sub"]
 
-    brands = []
+    brands, used = [], set()
     for b in raw["brands"]:
         name = b["name"].strip()
-        brands.append({"name": name, "slug": b["slug"]})
+        # readable URL from the brand name (Wix used codes like "shop-49")
+        slug = re.sub(r"[^a-z0-9]+", "-", name.lower().replace("&", " and ").replace("'", "")).strip("-") or b["slug"]
+        base, n = slug, 2
+        while slug in used:
+            slug, n = f"{base}-{n}", n + 1
+        used.add(slug)
+        brands.append({"name": name, "slug": slug})
         for p in b["products"]:
             q = products.setdefault(p["u"], dict(p, brands=[]))
             q.setdefault("dept", "products")
-            if b["slug"] not in q["brands"]:
-                q["brands"].append(b["slug"])
+            if slug not in q["brands"]:
+                q["brands"].append(slug)
 
     depts = [{"key": k, "name": n, "blurb": bl, "subs": SUBS.get(k, [])} for k, n, bl in DEPARTMENTS]
     out = {"source": "coolbeautysupply.org (Wix store)", "departments": depts, "brands": brands, "products": products}

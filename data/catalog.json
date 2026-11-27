@@ -6,23 +6,23 @@
 },
 {
 "name": "Adore",
-"slug": "shop-9"
+"slug": "adore"
 },
 {
 "name": "Africa's Best",
-"slug": "shop-27"
+"slug": "africas-best"
 },
 {
 "name": "African Essence",
-"slug": "shop-30"
+"slug": "african-essence"
 },
 {
 "name": "African Pride",
-"slug": "shop-31"
+"slug": "african-pride"
 },
 {
 "name": "African Royale",
-"slug": "shop-32"
+"slug": "african-royale"
 },
 {
 "name": "AllDay",
@@ -30,11 +30,11 @@
 },
 {
 "name": "Ambi",
-"slug": "shop-34"
+"slug": "ambi"
 },
 {
 "name": "Ampro",
-"slug": "shop-36"
+"slug": "ampro"
 },
 {
 "name": "Andis",
@@ -42,7 +42,7 @@
 },
 {
 "name": "Aussie",
-"slug": "shop-37"
+"slug": "aussie"
 },
 {
 "name": "Avatar",
@@ -50,7 +50,7 @@
 },
 {
 "name": "ApHogee",
-"slug": "shop-129"
+"slug": "aphogee"
 },
 {
 "name": "Ardell",
@@ -58,11 +58,11 @@
 },
 {
 "name": "Arlo's Beard Oil",
-"slug": "shop-35"
+"slug": "arlos-beard-oil"
 },
 {
 "name": "As I Am",
-"slug": "shop-118"
+"slug": "as-i-am"
 },
 {
 "name": "Ashanti Naturals",
@@ -70,15 +70,15 @@
 },
 {
 "name": "Aunt Jackie's Curls & Coils",
-"slug": "shop-38"
+"slug": "aunt-jackies-curls-and-coils"
 },
 {
 "name": "B&C",
-"slug": "b-c"
+"slug": "b-and-c"
 },
 {
 "name": "Baby Don't Be Bald",
-"slug": "shop-39"
+"slug": "baby-dont-be-bald"
 },
 {
 "name": "BaBylissPRO",
@@ -86,15 +86,15 @@
 },
 {
 "name": "Bantu",
-"slug": "shop-40"
+"slug": "bantu"
 },
 {
 "name": "Barber Shop Aid",
-"slug": "shop-47"
+"slug": "barber-shop-aid"
 },
 {
 "name": "BB (Bronner Brothers)",
-"slug": "shop-41"
+"slug": "bb-bronner-brothers"
 },
 {
 "name": "Barbicide",
@@ -106,7 +106,7 @@
 },
 {
 "name": "Beautiful Life",
-"slug": "beautiful-life-1"
+"slug": "beautiful-life"
 },
 {
 "name": "Beautiful Textures",
@@ -122,11 +122,11 @@
 },
 {
 "name": "Bigen",
-"slug": "shop-42"
+"slug": "bigen"
 },
 {
 "name": "Biosilk",
-"slug": "shop-43"
+"slug": "biosilk"
 },
 {
 "name": "Black Magic",
@@ -134,7 +134,7 @@
 },
 {
 "name": "Blue Duchess",
-"slug": "shop-44"
+"slug": "blue-duchess"
 },
 {
 "name": "Black Ice",
@@ -142,7 +142,7 @@
 },
 {
 "name": "Blue Magic",
-"slug": "shop-45"
+"slug": "blue-magic"
 },
 {
 "name": "BMB",
@@ -162,11 +162,11 @@
 },
 {
 "name": "Bump Patrol",
-"slug": "shop-46"
+"slug": "bump-patrol"
 },
 {
 "name": "By Natures",
-"slug": "by-nature"
+"slug": "by-natures"
 },
 {
 "name": "Camille Rose",
@@ -174,19 +174,19 @@
 },
 {
 "name": "Cantu",
-"slug": "shop-48"
+"slug": "cantu"
 },
 {
 "name": "Care-Free Curl",
-"slug": "shop-49"
+"slug": "care-free-curl"
 },
 {
 "name": "Carol's Daughter",
-"slug": "shop-50"
+"slug": "carols-daughter"
 },
 {
 "name": "Chazap",
-"slug": "shop-51"
+"slug": "chazap"
 },
 {
 "name": "Chi",
@@ -194,15 +194,15 @@
 },
 {
 "name": "Clairol",
-"slug": "shop-123"
+"slug": "clairol"
 },
 {
 "name": "Clean Life",
-"slug": "shop-130"
+"slug": "clean-life"
 },
 {
 "name": "Clubman",
-"slug": "shop-52"
+"slug": "clubman"
 },
 {
 "name": "Clippercide",
@@ -210,11 +210,11 @@
 },
 {
 "name": "Cococare",
-"slug": "shop-53"
+"slug": "cococare"
 },
 {
 "name": "Color Oops",
-"slug": "shop-54"
+"slug": "color-oops"
 },
 {
 "name": "Colorful",
@@ -226,11 +226,11 @@
 },
 {
 "name": "Cover Your Gray",
-"slug": "shop-55"
+"slug": "cover-your-gray"
 },
 {
 "name": "Creme of Nature",
-"slug": "shop-56"
+"slug": "creme-of-nature"
 },
 {
 "name": "Curly Baby",
@@ -238,7 +238,7 @@
 },
 {
 "name": "Curly Kids",
-"slug": "shop-57"
+"slug": "curly-kids"
 },
 {
 "name": "Curls",
@@ -246,15 +246,15 @@
 },
 {
 "name": "Dark & Lovely",
-"slug": "shop-58"
+"slug": "dark-and-lovely"
 },
 {
 "name": "DAX",
-"slug": "shop-59"
+"slug": "dax"
 },
 {
 "name": "DeMert",
-"slug": "shop-60"
+"slug": "demert"
 },
 {
 "name": "Deodorant",
@@ -262,7 +262,7 @@
 },
 {
 "name": "Design Essentials",
-"slug": "shop-61"
+"slug": "design-essentials"
 },
 {
 "name": "Difeel",
@@ -270,11 +270,11 @@
 },
 {
 "name": "Doo Gro",
-"slug": "shop-62"
+"slug": "doo-gro"
 },
 {
 "name": "Dr. Miracle's",
-"slug": "shop-63"
+"slug": "dr-miracles"
 },
 {
 "name": "Dr. Tumeric",
@@ -282,11 +282,11 @@
 },
 {
 "name": "Duke",
-"slug": "shop-64"
+"slug": "duke"
 },
 {
 "name": "Dy-Zoff",
-"slug": "shop-65"
+"slug": "dy-zoff"
 },
 {
 "name": "Duster-X",
@@ -306,7 +306,7 @@
 },
 {
 "name": "ECO Style",
-"slug": "shop-66"
+"slug": "eco-style"
 },
 {
 "name": "Effasol",
@@ -314,11 +314,11 @@
 },
 {
 "name": "Fair & White",
-"slug": "fair-white"
+"slug": "fair-and-white"
 },
 {
 "name": "Fro Babies Hair",
-"slug": "shop-131"
+"slug": "fro-babies-hair"
 },
 {
 "name": "Gentle Treatment",
@@ -330,11 +330,11 @@
 },
 {
 "name": "Ghost Bond",
-"slug": "shop-68"
+"slug": "ghost-bond"
 },
 {
 "name": "Gigi",
-"slug": "shop"
+"slug": "gigi"
 },
 {
 "name": "Godefroy",
@@ -342,7 +342,7 @@
 },
 {
 "name": "Got2B",
-"slug": "got-2-b"
+"slug": "got2b"
 },
 {
 "name": "GOIPLE",
@@ -370,7 +370,7 @@
 },
 {
 "name": "High Time",
-"slug": "shop-73"
+"slug": "high-time"
 },
 {
 "name": "Hi-Pro-Pac",
@@ -378,11 +378,11 @@
 },
 {
 "name": "Hicks",
-"slug": "shop-71"
+"slug": "hicks"
 },
 {
 "name": "IC Fantasia",
-"slug": "fantasia-ic"
+"slug": "ic-fantasia"
 },
 {
 "name": "Immortal NYC",
@@ -398,7 +398,7 @@
 },
 {
 "name": "Jamaican Mango & Lime",
-"slug": "shop-74"
+"slug": "jamaican-mango-and-lime"
 },
 {
 "name": "Jhirmack",
@@ -406,11 +406,11 @@
 },
 {
 "name": "Just 5",
-"slug": "shop-75"
+"slug": "just-5"
 },
 {
 "name": "Just For Me",
-"slug": "shop-76"
+"slug": "just-for-me"
 },
 {
 "name": "Just For Men",
@@ -418,11 +418,11 @@
 },
 {
 "name": "KALEDISCOPE",
-"slug": "kaleidoscope"
+"slug": "kalediscope"
 },
 {
 "name": "Kemi",
-"slug": "shop-77"
+"slug": "kemi"
 },
 {
 "name": "KeraCare",
@@ -434,7 +434,7 @@
 },
 {
 "name": "Kiss Color & Care",
-"slug": "shop-127"
+"slug": "kiss-color-and-care"
 },
 {
 "name": "Kitikiti",
@@ -450,7 +450,7 @@
 },
 {
 "name": "Luster's",
-"slug": "luster-s"
+"slug": "lusters"
 },
 {
 "name": "Lustrasilk",
@@ -458,31 +458,31 @@
 },
 {
 "name": "Let's Jam",
-"slug": "shop-78"
+"slug": "lets-jam"
 },
 {
 "name": "Loc N",
-"slug": "shop-126"
+"slug": "loc-n"
 },
 {
 "name": "Loreal",
-"slug": "shop-124"
+"slug": "loreal"
 },
 {
 "name": "lottabody",
-"slug": "shop-79"
+"slug": "lottabody"
 },
 {
 "name": "Magic Collection",
-"slug": "shop-80"
+"slug": "magic-collection"
 },
 {
 "name": "Mane Choice",
-"slug": "shop-120"
+"slug": "mane-choice"
 },
 {
 "name": "Mane n Tail",
-"slug": "shop-81"
+"slug": "mane-n-tail"
 },
 {
 "name": "Mar-V-Cide",
@@ -510,11 +510,11 @@
 },
 {
 "name": "Murray's",
-"slug": "shop-128"
+"slug": "murrays"
 },
 {
 "name": "Mielle",
-"slug": "shop-119"
+"slug": "mielle"
 },
 {
 "name": "Nair",
@@ -522,11 +522,11 @@
 },
 {
 "name": "Nairobi",
-"slug": "shop-125"
+"slug": "nairobi"
 },
 {
 "name": "Nappy Styles",
-"slug": "shop-82"
+"slug": "nappy-styles"
 },
 {
 "name": "Naturaverde",
@@ -538,19 +538,19 @@
 },
 {
 "name": "ON Natural",
-"slug": "shop-83"
+"slug": "on-natural"
 },
 {
 "name": "Optimum",
-"slug": "shop-84"
+"slug": "optimum"
 },
 {
 "name": "ORS",
-"slug": "shop-85"
+"slug": "ors"
 },
 {
 "name": "Pantene",
-"slug": "shop-132"
+"slug": "pantene"
 },
 {
 "name": "Peruvian",
@@ -570,15 +570,15 @@
 },
 {
 "name": "Precise",
-"slug": "shop-87"
+"slug": "precise"
 },
 {
 "name": "Pro-Line",
-"slug": "shop-88"
+"slug": "pro-line"
 },
 {
 "name": "Profectly",
-"slug": "shop-89"
+"slug": "profectly"
 },
 {
 "name": "Professional",
@@ -586,7 +586,7 @@
 },
 {
 "name": "Queen Helene",
-"slug": "shop-90"
+"slug": "queen-helene"
 },
 {
 "name": "RA Cosmetics",
@@ -598,19 +598,19 @@
 },
 {
 "name": "Ravac",
-"slug": "razac"
+"slug": "ravac"
 },
 {
 "name": "Remi",
-"slug": "shop-91"
+"slug": "remi"
 },
 {
 "name": "Revlon",
-"slug": "shop-92"
+"slug": "revlon"
 },
 {
 "name": "Rinju",
-"slug": "shop-93"
+"slug": "rinju"
 },
 {
 "name": "Roberts Diamond Bond",
@@ -622,7 +622,7 @@
 },
 {
 "name": "Salon Pro",
-"slug": "shop-133"
+"slug": "salon-pro"
 },
 {
 "name": "SC Smart Care",
@@ -630,11 +630,11 @@
 },
 {
 "name": "Shea Moisture",
-"slug": "shop-95"
+"slug": "shea-moisture"
 },
 {
 "name": "Silicon Mix",
-"slug": "shop-96"
+"slug": "silicon-mix"
 },
 {
 "name": "SKALA",
@@ -642,11 +642,11 @@
 },
 {
 "name": "Soft & Precious",
-"slug": "soft-precious"
+"slug": "soft-and-precious"
 },
 {
 "name": "Softee",
-"slug": "shop-99"
+"slug": "softee"
 },
 {
 "name": "Suavecito",
@@ -662,31 +662,31 @@
 },
 {
 "name": "Stephan's",
-"slug": "stephan-s"
+"slug": "stephans"
 },
 {
 "name": "Sulfur8",
-"slug": "shop-101"
+"slug": "sulfur8"
 },
 {
 "name": "Summit",
-"slug": "shop-102"
+"slug": "summit"
 },
 {
 "name": "Superstar",
-"slug": "shop-103"
+"slug": "superstar"
 },
 {
 "name": "Swan",
-"slug": "shop-104"
+"slug": "swan"
 },
 {
 "name": "Smart Care Natural Products",
-"slug": "shop-97"
+"slug": "smart-care-natural-products"
 },
 {
 "name": "Soft & Beautiful",
-"slug": "shop-98"
+"slug": "soft-and-beautiful"
 },
 {
 "name": "Style Factor",
@@ -694,7 +694,7 @@
 },
 {
 "name": "T.N. Dickinson's",
-"slug": "t-n-dickinson-s"
+"slug": "t-n-dickinsons"
 },
 {
 "name": "TAHA",
@@ -702,23 +702,23 @@
 },
 {
 "name": "Taliah Waajid",
-"slug": "shop-135"
+"slug": "taliah-waajid"
 },
 {
 "name": "TGIN",
-"slug": "shop-105"
+"slug": "tgin"
 },
 {
 "name": "Toppik",
-"slug": "shop-106"
+"slug": "toppik"
 },
 {
 "name": "Touchdown",
-"slug": "shop-107"
+"slug": "touchdown"
 },
 {
 "name": "TwistedSista",
-"slug": "shop-134"
+"slug": "twistedsista"
 },
 {
 "name": "TYCHE",
@@ -742,7 +742,7 @@
 },
 {
 "name": "Ultra Sheen",
-"slug": "shop-108"
+"slug": "ultra-sheen"
 },
 {
 "name": "Vaseline",
@@ -758,7 +758,7 @@
 },
 {
 "name": "Via Natural",
-"slug": "shop-109"
+"slug": "via-natural"
 },
 {
 "name": "Vigorol",
@@ -774,7 +774,7 @@
 },
 {
 "name": "Wave Builder",
-"slug": "shop-110"
+"slug": "wave-builder"
 },
 {
 "name": "WELLA",
@@ -782,7 +782,7 @@
 },
 {
 "name": "Wild Growth",
-"slug": "shop-112"
+"slug": "wild-growth"
 },
 {
 "name": "Wildroot",
@@ -794,11 +794,11 @@
 },
 {
 "name": "Wet N Wavy",
-"slug": "shop-113"
+"slug": "wet-n-wavy"
 },
 {
 "name": "Wetline Xtreme",
-"slug": "shop-33"
+"slug": "wetline-xtreme"
 },
 {
 "name": "White Rain",
@@ -921,7 +921,7 @@
 "products": {
 "100-natural-water-free-cleanser": {
 "brands": [
-"shop-83"
+"on-natural"
 ],
 "cp": "",
 "dept": "products",
@@ -938,7 +938,7 @@
 },
 "100-virgin-coconut-oil-conditioner": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -955,7 +955,7 @@
 },
 "100-virgin-coconut-oil-leave-in-treatment": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -972,7 +972,7 @@
 },
 "100-virgin-coconut-oil-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -1178,7 +1178,7 @@
 },
 "360-style-pomade": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -1195,7 +1195,7 @@
 },
 "360-stylin-blow-out-regular": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -1566,7 +1566,7 @@
 },
 "adore-color-52color": {
 "brands": [
-"shop-9"
+"adore"
 ],
 "cp": "",
 "dept": "products",
@@ -1586,7 +1586,7 @@
 },
 "africa-s-best-ultimate-originals-therapy-argan-oil-stimulating-growth-oil": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -1603,7 +1603,7 @@
 },
 "african-essence-control-wig-shampoo-for-human-and-synthetic-hair": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -1620,7 +1620,7 @@
 },
 "african-pride-black-castor-miracle-braid-scalp-cleansing-rinse": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1637,7 +1637,7 @@
 },
 "african-pride-black-castor-miracle-extra-hold-braid-loc-twist-gel": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1654,7 +1654,7 @@
 },
 "african-pride-black-castor-miracle-hair-and-scalp-sealing-oil": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1671,7 +1671,7 @@
 },
 "african-pride-dream-kids-olive-miracle-creme": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1688,7 +1688,7 @@
 },
 "african-pride-dream-kids-olive-miracle-quick-bounce-detangling-hair-pudding": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1705,7 +1705,7 @@
 },
 "african-pride-olive-miracle-anti-breakage-formula": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1722,7 +1722,7 @@
 },
 "african-pride-olive-miracle-anti-breakage-leave-in-conditioner": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1739,7 +1739,7 @@
 },
 "african-pride-olive-miracle-anti-breakage-leave-in-conditioner-cream": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1756,7 +1756,7 @@
 },
 "african-pride-olive-miracle-deep-conditioning-treatment": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -1773,7 +1773,7 @@
 },
 "after-shave-treatment-original": {
 "brands": [
-"shop-46"
+"bump-patrol"
 ],
 "cp": "",
 "dept": "products",
@@ -2097,7 +2097,7 @@
 },
 "almond-avocado-anti-frizz-curl-defining-gel": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -2114,7 +2114,7 @@
 },
 "almond-milk-leave-in-conditioner": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -2131,7 +2131,7 @@
 },
 "almond-milk-shampoo": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -2148,7 +2148,7 @@
 },
 "ambi-even-and-clear-foaming-cleanser": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2165,7 +2165,7 @@
 },
 "ambi-even-clear-fade-cream-for-hyperpigmentation-moderate-dark-spots": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2182,7 +2182,7 @@
 },
 "ambi-even-clear-fade-cream-stubborn-dark-spots-1": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2199,7 +2199,7 @@
 },
 "ambi-even-clear-pore-minimizing-toner": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2216,7 +2216,7 @@
 },
 "ambi-face-body-bar-african-black-soap-oily-combination-skin": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2233,7 +2233,7 @@
 },
 "ambi-goat-milk-face-body-bar": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2250,7 +2250,7 @@
 },
 "ambi-hemp-face-body-bar-soap": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -2267,7 +2267,7 @@
 },
 "ampro-shine-n-jam-conditioning-gel-rainbow-edge-gel-strawberry": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2284,7 +2284,7 @@
 },
 "ampro-shine-n-jam-conditioning-gel-regular-hold": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2301,7 +2301,7 @@
 },
 "ampro-shine-n-jam-magic-fingers-finishing-sheen-for-braiders": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2318,7 +2318,7 @@
 },
 "ampro-shine-n-jam-rainbow-edges-banana-pudding": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2335,7 +2335,7 @@
 },
 "ampro-shine-n-jam-rainbow-edges-cherry-apple": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2352,7 +2352,7 @@
 },
 "ampro-shine-n-jam-rainbow-edges-melon-slice": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2369,7 +2369,7 @@
 },
 "ampro-shine-n-jam-silk-edges-olive-oil": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -2386,7 +2386,7 @@
 },
 "ampro-shine-n-jam-supreme-hold-gel": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -5948,7 +5948,7 @@
 },
 "anti-breakage-olive-oil": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -5965,7 +5965,7 @@
 },
 "anti-itch-growth-oil": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -5982,7 +5982,7 @@
 },
 "aphogee-deep-moisture-shampoo": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -5999,7 +5999,7 @@
 },
 "aphogee-keratin-2-minute-reconstructor-packette": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -6016,7 +6016,7 @@
 },
 "aphogee-keratin-green-tea-restructurizer": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -6033,7 +6033,7 @@
 },
 "aphogee-shampoo-for-damaged-hair": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -6050,7 +6050,7 @@
 },
 "aphogee-shampoo-for-damaged-hair-balancing-moisturizer": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -6067,7 +6067,7 @@
 },
 "aphogee-two-step-protein-treatment-balancing-moisturizer": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -6084,7 +6084,7 @@
 },
 "aphogee-two-step-treatment-protein-for-damaged-hair": {
 "brands": [
-"shop-129"
+"aphogee"
 ],
 "cp": "",
 "dept": "products",
@@ -6169,7 +6169,7 @@
 },
 "argan-curls-argan-buttermilk-leave-in-hair-milk": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6186,7 +6186,7 @@
 },
 "argan-oil-7-in-1-leave-in-treatment": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6203,7 +6203,7 @@
 },
 "argan-oil-apple-cider-vinegar-clarifying-rinse": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6220,7 +6220,7 @@
 },
 "argan-oil-day-night-hair-scalp-conditioner-hair-dress": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6237,7 +6237,7 @@
 },
 "argan-oil-flexible-styling-snot": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6254,7 +6254,7 @@
 },
 "argan-oil-gloss-shine-mist": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6271,7 +6271,7 @@
 },
 "argan-oil-heat-protector-blow-out-cream": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6288,7 +6288,7 @@
 },
 "argan-oil-intensive-conditioning-treatment": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6305,7 +6305,7 @@
 },
 "argan-oil-leave-in-conditioning-repair-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -6322,7 +6322,7 @@
 },
 "argan-oil-moisture-shine-curl-activator-cream": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6339,7 +6339,7 @@
 },
 "argan-oil-moisture-shine-shampoo": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6356,7 +6356,7 @@
 },
 "argan-oil-moisturizer": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6373,7 +6373,7 @@
 },
 "argan-oil-perfect-edges": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6395,7 +6395,7 @@
 },
 "argan-oil-strength-shine-leave-in-conditioner": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6412,7 +6412,7 @@
 },
 "argan-oil-style-shine-foaming-mousse": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -6429,7 +6429,7 @@
 },
 "argan-oil-vitamin-e": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -6446,7 +6446,7 @@
 },
 "arlo-s-bald-head-shaving-lotion": {
 "brands": [
-"shop-35"
+"arlos-beard-oil"
 ],
 "cp": "",
 "dept": "products",
@@ -6463,7 +6463,7 @@
 },
 "arlo-s-razor-bump-skin-care-lotion": {
 "brands": [
-"shop-35"
+"arlos-beard-oil"
 ],
 "cp": "",
 "dept": "products",
@@ -6512,7 +6512,7 @@
 },
 "as-i-am-classic-curl-clarity-shampoo": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6529,7 +6529,7 @@
 },
 "as-i-am-classic-moisture-milk": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6546,7 +6546,7 @@
 },
 "as-i-am-cocoshea-spray-moisturizer": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6563,7 +6563,7 @@
 },
 "as-i-am-dandruff-cowash-olive-tea-tree-oil": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6580,7 +6580,7 @@
 },
 "as-i-am-detangling-conditioner-leave-in-tangle-releaser": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6597,7 +6597,7 @@
 },
 "as-i-am-double-butter-cream-rich-daily-moisturizer": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6614,7 +6614,7 @@
 },
 "as-i-am-dry-and-itchy-scalp-care-oil-treatment": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6631,7 +6631,7 @@
 },
 "as-i-am-dry-itchy-scalp-care-conditioner": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6648,7 +6648,7 @@
 },
 "as-i-am-dry-itchy-scalp-care-dandruff-shampoo": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6665,7 +6665,7 @@
 },
 "as-i-am-dry-itchy-scalp-care-olive-tea-tree-oil-treatment": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6682,7 +6682,7 @@
 },
 "as-i-am-jamaican-black-castor-oil-conditioner": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6699,7 +6699,7 @@
 },
 "as-i-am-jamaican-black-castor-oil-leave-in-conditioner": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6716,7 +6716,7 @@
 },
 "as-i-am-jamaican-black-castor-oil-shampoo": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6733,7 +6733,7 @@
 },
 "as-i-am-jamaican-black-castor-oil-smoothie": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6750,7 +6750,7 @@
 },
 "as-i-am-jbco-masque": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6767,7 +6767,7 @@
 },
 "as-i-am-leave-in-conditioner": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6784,7 +6784,7 @@
 },
 "as-i-am-long-and-luxe-conditioner": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6801,7 +6801,7 @@
 },
 "as-i-am-long-and-luxe-curl-enhancing-smoothie-16-ounce": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6818,7 +6818,7 @@
 },
 "as-i-am-long-and-luxe-grohair-oil-4-fl-oz": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6835,7 +6835,7 @@
 },
 "as-i-am-long-and-luxe-pomegranate-and-passion-fruit-scalp-serum": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6852,7 +6852,7 @@
 },
 "as-i-am-long-luxe-fruit-growash": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6869,7 +6869,7 @@
 },
 "as-i-am-long-luxe-gro-edges": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6886,7 +6886,7 @@
 },
 "as-i-am-long-luxe-pomegranate-passion-fruit-groyogurt-leave-in-conditioner": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6903,7 +6903,7 @@
 },
 "as-i-am-restore-and-repair-jamaican-black-castor-oil-cowash": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6920,7 +6920,7 @@
 },
 "as-i-am-restore-repair-jamaican-black-castor-oil-water": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6937,7 +6937,7 @@
 },
 "as-i-am-rice-water-spray": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6954,7 +6954,7 @@
 },
 "as-i-am-rosemary-hair-water": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -6989,7 +6989,7 @@
 },
 "aunt-jackie-s-aloe-and-mint-cool-it-stimulating-moisturizing-conditioner": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7006,7 +7006,7 @@
 },
 "aunt-jackie-s-aloe-mint-recipes-wake-up-refresher-spray": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7023,7 +7023,7 @@
 },
 "aunt-jackie-s-aunt-jackies-girls-knot-havin-it-leave-in-detangling-moisturizer": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7040,7 +7040,7 @@
 },
 "aunt-jackie-s-baby-girl-curls-curling-and-twisting-custard-coconut-15-ounce": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7057,7 +7057,7 @@
 },
 "aunt-jackie-s-coco-wash-coconut-milk-conditioning-cleanser": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7074,7 +7074,7 @@
 },
 "aunt-jackie-s-coconut-curl-boss-curling-gelee-packette": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7091,7 +7091,7 @@
 },
 "aunt-jackie-s-curl-la-la-moisturizing-shine-enhancing-hair-defining-custard-crea": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7108,7 +7108,7 @@
 },
 "aunt-jackie-s-curls-coils-coconut-crème-recipes-coco-repair-deep-conditioner": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7125,7 +7125,7 @@
 },
 "aunt-jackie-s-flaxseed-recipes-curl-mane-tenance-defining-curl-whip": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7142,7 +7142,7 @@
 },
 "aunt-jackie-s-flaxseed-recipes-don-t-shrink-elongating-hair-curling-gel-for-natu": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7159,7 +7159,7 @@
 },
 "aunt-jackie-s-flaxseed-recipes-purify-me-moisturizing-co-wash-cleanser": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7176,7 +7176,7 @@
 },
 "aunt-jackie-s-flaxseed-recipes-tame-my-edge-smoothing-hair-gel-for-smoother-hea": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7193,7 +7193,7 @@
 },
 "aunt-jackie-s-girls-heads-up-moisturizing-softening-shampoo-aunt7-coconut": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7210,7 +7210,7 @@
 },
 "aunt-jackie-s-girls-soft-sassy-super-duper-softening-conditioner-15-fl-oz-whit": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7227,7 +7227,7 @@
 },
 "aunt-jackie-s-grapeseed-style-slicked-flexible-styling-glue": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7244,7 +7244,7 @@
 },
 "aunt-jackie-s-growth-oil-grape-seed-avocado-4-oz-yellow": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7261,7 +7261,7 @@
 },
 "aunt-jackie-s-half-half-hydrating-silkening-hair-milk": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7278,7 +7278,7 @@
 },
 "aunt-jackie-s-natural-growth-oil-blends-repair-my-hair-argan-revives-and-cond": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7295,7 +7295,7 @@
 },
 "aunt-jackies-coconut-creme-curl-boss-curling-gelee": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7312,7 +7312,7 @@
 },
 "aunt-jackies-girls-e-blast-vitamin-e-and-flaxseed-scalp-remedy-yellow-8-fl-oz": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7329,7 +7329,7 @@
 },
 "aunt-jackies-growth-oil-frizz-rebel-coconut-almond": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -7346,7 +7346,7 @@
 },
 "aussie-3-minute-miracle-moist-detangling-deep-conditioner": {
 "brands": [
-"shop-37"
+"aussie"
 ],
 "cp": "",
 "dept": "products",
@@ -7403,7 +7403,7 @@
 },
 "b-c-products-skin-tight-professional-strength": {
 "brands": [
-"b-c"
+"b-and-c"
 ],
 "cp": "",
 "dept": "products",
@@ -7420,7 +7420,7 @@
 },
 "b-c-skin-tight-extra-strength-in-grown-hair-and-razor-bump-creme": {
 "brands": [
-"b-c"
+"b-and-c"
 ],
 "cp": "",
 "dept": "products",
@@ -7437,7 +7437,7 @@
 },
 "b-c-skin-tight-razor-bump-ingrown-hair-ointment-extra-strength": {
 "brands": [
-"b-c"
+"b-and-c"
 ],
 "cp": "",
 "dept": "products",
@@ -7454,7 +7454,7 @@
 },
 "babassu-oil-mint-deep-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -7488,7 +7488,7 @@
 },
 "baby-don-t-be-bald-complete-hair-scalp-treatment-gro-strong": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7505,7 +7505,7 @@
 },
 "baby-don-t-be-bald-jamaican-black-castor-oil-hair-growth-oil-original": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7522,7 +7522,7 @@
 },
 "baby-don-t-be-bald-maximum-strength-therapeutic-scalp-oil": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7539,7 +7539,7 @@
 },
 "baby-don-t-be-bald-triple-strength-thickening-conditioner": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7556,7 +7556,7 @@
 },
 "baby-dont-be-bald-jamaican-black-castor-hair-growth-oil-tea-tree": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7573,7 +7573,7 @@
 },
 "baby-hair-scalp-nourishment-triple-strength": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7751,7 +7751,7 @@
 },
 "barber-shop-aid-after-shave-fresh-cool": {
 "brands": [
-"shop-47"
+"barber-shop-aid"
 ],
 "cp": "",
 "dept": "products",
@@ -7768,7 +7768,7 @@
 },
 "barber-shop-aid-sport-heat-after-shave-12-5oz": {
 "brands": [
-"shop-47"
+"barber-shop-aid"
 ],
 "cp": "",
 "dept": "products",
@@ -7805,7 +7805,7 @@
 },
 "bb-bronner-bros-tropical-roots-coil-cream": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -7822,7 +7822,7 @@
 },
 "bb-bronner-bros-tropical-roots-twist-cream": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -7839,7 +7839,7 @@
 },
 "bb-jamaican-black-castor-peppermint-hair-growth-oil-4-oz": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -7942,7 +7942,7 @@
 },
 "beard-hair-oil": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -7974,7 +7974,7 @@
 },
 "beard-oil-w-argan-oil": {
 "brands": [
-"shop-35"
+"arlos-beard-oil"
 ],
 "cp": "",
 "dept": "products",
@@ -7991,7 +7991,7 @@
 },
 "beard-oil-w-tea-tree-oil": {
 "brands": [
-"shop-35"
+"arlos-beard-oil"
 ],
 "cp": "",
 "dept": "products",
@@ -8008,7 +8008,7 @@
 },
 "beard-oil-w-vitamin-e": {
 "brands": [
-"shop-35"
+"arlos-beard-oil"
 ],
 "cp": "",
 "dept": "products",
@@ -8109,7 +8109,7 @@
 },
 "bigen-ez-hair-color-for-men-m2-real-black": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -8129,7 +8129,7 @@
 },
 "bigen-moisture-plus-deep-conditioner": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -8146,7 +8146,7 @@
 },
 "biosilk-silk-therapy-conditioner": {
 "brands": [
-"shop-43"
+"biosilk"
 ],
 "cp": "",
 "dept": "products",
@@ -8163,7 +8163,7 @@
 },
 "biosilk-silk-therapy-lite": {
 "brands": [
-"shop-43"
+"biosilk"
 ],
 "cp": "",
 "dept": "products",
@@ -8180,7 +8180,7 @@
 },
 "biosilk-silk-therapy-original": {
 "brands": [
-"shop-43"
+"biosilk"
 ],
 "cp": "",
 "dept": "products",
@@ -8199,7 +8199,7 @@
 },
 "biosilk-silk-therapy-spray-spritz": {
 "brands": [
-"shop-43"
+"biosilk"
 ],
 "cp": "",
 "dept": "products",
@@ -8216,7 +8216,7 @@
 },
 "biosilk-silk-therapy-thermal-shield-7-fluid-ounce": {
 "brands": [
-"shop-43"
+"biosilk"
 ],
 "cp": "",
 "dept": "products",
@@ -8252,7 +8252,7 @@
 },
 "black-castor-oil-amla": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8269,7 +8269,7 @@
 },
 "black-castor-oil-coconut": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8286,7 +8286,7 @@
 },
 "black-castor-oil-lavendar": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8303,7 +8303,7 @@
 },
 "black-castor-oil-lemon-grass": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8320,7 +8320,7 @@
 },
 "black-castor-oil-mango-papaya": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8337,7 +8337,7 @@
 },
 "black-castor-oil-original": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8354,7 +8354,7 @@
 },
 "black-castor-oil-peppermint": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8371,7 +8371,7 @@
 },
 "black-castor-oil-rosemary": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8388,7 +8388,7 @@
 },
 "black-castor-oil-tea-tree": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -8799,7 +8799,7 @@
 },
 "black-soap": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -8816,7 +8816,7 @@
 },
 "black-vanilla-hair-smoothie": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -8833,7 +8833,7 @@
 },
 "black-vanilla-pure-hair-oil": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -8965,7 +8965,7 @@
 },
 "blonde-protect-blonde-bond-rebuilding": {
 "brands": [
-"shop-54"
+"color-oops"
 ],
 "cp": "",
 "dept": "products",
@@ -8982,7 +8982,7 @@
 },
 "blue-magic-olive-oil-hair-conditioner": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -8999,7 +8999,7 @@
 },
 "blue-styling-gel-sport": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -9474,7 +9474,7 @@
 },
 "braid-braiding-gel": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -9491,7 +9491,7 @@
 },
 "braid-detangling-leave-in-spray": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -9525,7 +9525,7 @@
 },
 "braid-sheen-spray": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -9542,7 +9542,7 @@
 },
 "braid-sheen-spray-bonus": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -9591,7 +9591,7 @@
 },
 "braid-strengthening-growth-oil": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -9608,7 +9608,7 @@
 },
 "braid-twist-remover": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -9625,7 +9625,7 @@
 },
 "brazilian-curly-cocktail-curl-cream": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -9790,7 +9790,7 @@
 },
 "bronner-brothers-tropical-roots-curl-pudding": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -9807,7 +9807,7 @@
 },
 "bronner-brothers-tropical-roots-locking-gel-6-ounce": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -9854,7 +9854,7 @@
 },
 "brush-in-color": {
 "brands": [
-"shop-55"
+"cover-your-gray"
 ],
 "cp": "",
 "dept": "products",
@@ -9874,7 +9874,7 @@
 },
 "brx-braid-extensions-sheen-spray": {
 "brands": [
-"shop-32"
+"african-royale"
 ],
 "cp": "",
 "dept": "products",
@@ -10482,7 +10482,7 @@
 },
 "bump-stopper-2-after-shave-double-strength": {
 "brands": [
-"shop-73"
+"high-time"
 ],
 "cp": "",
 "dept": "products",
@@ -10499,7 +10499,7 @@
 },
 "bump-stopper-sensitive": {
 "brands": [
-"shop-73"
+"high-time"
 ],
 "cp": "",
 "dept": "products",
@@ -10532,7 +10532,7 @@
 },
 "by-nature-aloe-vera-mist": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10551,7 +10551,7 @@
 },
 "by-natures-100-natural-african-black-soap-original": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10568,7 +10568,7 @@
 },
 "by-natures-100-natural-african-black-soap-peppermint-oil": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10585,7 +10585,7 @@
 },
 "by-natures-african-black-soap-w-argan-oil": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10602,7 +10602,7 @@
 },
 "by-natures-african-black-soap-w-black-castor-oil": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10619,7 +10619,7 @@
 },
 "by-natures-african-black-soap-with-coconut-oil": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10636,7 +10636,7 @@
 },
 "by-natures-collagen-rose-water-mist": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10653,7 +10653,7 @@
 },
 "by-natures-rose-water-mist": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10670,7 +10670,7 @@
 },
 "by-natures-rose-water-mist-travel-size": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -10687,7 +10687,7 @@
 },
 "cactus-gro": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -11026,7 +11026,7 @@
 },
 "cantu-avocado-curl-activator-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11043,7 +11043,7 @@
 },
 "cantu-avocado-hydrating-curling-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11060,7 +11060,7 @@
 },
 "cantu-avocado-hydrating-shampoo-sulfate-free": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11077,7 +11077,7 @@
 },
 "cantu-avocado-leave-in-conditioner-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11094,7 +11094,7 @@
 },
 "cantu-care-for-kids-control-go-styling-gel": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11111,7 +11111,7 @@
 },
 "cantu-comeback-next-day-curl-revitalizer-12-fluid-ounce": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11128,7 +11128,7 @@
 },
 "cantu-for-men-hair-beard-oil": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11145,7 +11145,7 @@
 },
 "cantu-men-s-shea-butter-curl-activator-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11162,7 +11162,7 @@
 },
 "cantu-shea-butter-coconut-oil-shine-hold-mist": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11179,7 +11179,7 @@
 },
 "cantu-shea-butter-conditioning-creamy-hair-lotion": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11196,7 +11196,7 @@
 },
 "cantu-shea-butter-deep-treatment-masque": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11213,7 +11213,7 @@
 },
 "cantu-shea-butter-define-shine-custard": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11230,7 +11230,7 @@
 },
 "cantu-shea-butter-for-natural-hair-leave-in-conditioning-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11247,7 +11247,7 @@
 },
 "cantu-shea-butter-for-natural-hair-moisturizing-curl-activator-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11264,7 +11264,7 @@
 },
 "cantu-shea-butter-men-s-collection-leave-in-conditioner": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11281,7 +11281,7 @@
 },
 "cantu-shea-butter-moisturizing-twist-lock-gel": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11298,7 +11298,7 @@
 },
 "cantu-shea-butter-sulfate-free-cleansing-cream-shampoo-cleanse": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11315,7 +11315,7 @@
 },
 "cantu-shea-butter-sulfate-free-hydrating-cream-conditioner": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11332,7 +11332,7 @@
 },
 "care-for-kids-conditioning-detangler": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11349,7 +11349,7 @@
 },
 "care-for-kids-dry-shampoo-foam": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11366,7 +11366,7 @@
 },
 "care-for-kids-nourishing-conditioner": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11383,7 +11383,7 @@
 },
 "care-for-kids-nourishing-shampoo": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -11400,7 +11400,7 @@
 },
 "carol-s-daughter-black-vanilla-hair-sheen": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11417,7 +11417,7 @@
 },
 "carol-s-daughter-born-to-repair": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11434,7 +11434,7 @@
 },
 "carol-s-daughter-carol-s-daughter-marula-curl-therapy-3-piece-starter-kit": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11451,7 +11451,7 @@
 },
 "carol-s-daughter-coco-creme-curl-quenching-conditioner": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11468,7 +11468,7 @@
 },
 "carol-s-daughter-coco-crème-curl-quenching-shampoo": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11485,7 +11485,7 @@
 },
 "carol-s-daughter-goddess-strength-fortifying-conditioner": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11502,7 +11502,7 @@
 },
 "carol-s-daughter-goddess-strength-fortifying-sulfate-free-shampoo": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11519,7 +11519,7 @@
 },
 "carol-s-daughter-goddness-strength-divine-strength-leave-in-milk": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11536,7 +11536,7 @@
 },
 "carol-s-daughter-hair-milk-curl-refresher-spray": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11553,7 +11553,7 @@
 },
 "carol-s-daughter-moisturizing-shine-hair-pomade": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11570,7 +11570,7 @@
 },
 "carols-daughter-coco-creme-coil-enhancing-moisture-butter": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11587,7 +11587,7 @@
 },
 "carols-daughter-coco-creme-curl-perfecting-water-coco-mist": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11604,7 +11604,7 @@
 },
 "carols-daughter-hair-milk-4-in-1-combing-cream": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11621,7 +11621,7 @@
 },
 "carols-daughter-hair-milk-original-leave-in-moisturizer": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -11638,7 +11638,7 @@
 },
 "carrot-oil": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -11655,7 +11655,7 @@
 },
 "castor-oil": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -11754,7 +11754,7 @@
 },
 "chic-bond-invisible-hold-lace-wig-bond": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -11774,7 +11774,7 @@
 },
 "cholesterol-conditioning": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -11791,7 +11791,7 @@
 },
 "cholesterol-hot-oil-treatment": {
 "brands": [
-"shop-90"
+"queen-helene"
 ],
 "cp": "",
 "dept": "products",
@@ -11808,7 +11808,7 @@
 },
 "clairol-beautiful-collection-hair-color": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11831,7 +11831,7 @@
 },
 "clairol-beautiful-collections-advanced-gray-solution": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11854,7 +11854,7 @@
 },
 "clairol-bw2-tub-powder-lightener-extra-strength": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11871,7 +11871,7 @@
 },
 "clairol-kaleidocolors-blue-powder-lightener-packette-1oz": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11888,7 +11888,7 @@
 },
 "clairol-professional-bw2-hair-powder-lightener-for-hair-lightening-1": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11910,7 +11910,7 @@
 },
 "clairol-professional-kaleidocolors-blue-powder-lightener": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11927,7 +11927,7 @@
 },
 "clairol-professional-kaleidocolors-clear-ice-powder-lightener": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11944,7 +11944,7 @@
 },
 "clairol-professional-kaleidocolors-violet-powder-lightener": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11961,7 +11961,7 @@
 },
 "clairol-professional-pure-white-hair-developers-for-lightening-gray-coverage": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11978,7 +11978,7 @@
 },
 "clairol-professional-pure-white-hair-developers-for-lightening-gray-coverage-1": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -11995,7 +11995,7 @@
 },
 "clairol-professional-pure-white-hair-developers-for-lightening-gray-coverage-2": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12012,7 +12012,7 @@
 },
 "clairol-professional-shimmer-lights-conditioners-for-neutralizing-brassy-tones-w": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12032,7 +12032,7 @@
 },
 "clairol-professional-shimmer-lights-permanent-cream-toner-smoky-pearl": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12049,7 +12049,7 @@
 },
 "clairol-professional-shimmer-lights-plex-lightener-and-treatment-for-cool-blonde": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12068,7 +12068,7 @@
 },
 "clairol-professional-shimmer-lights-shampoo-for-neutralizing-brassy-tones-with-r": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12088,7 +12088,7 @@
 },
 "clairol-professional-shimmer-lights-violet-toning-mask-for-neutralizing-brassy-t": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12105,7 +12105,7 @@
 },
 "clairol-pure-white-10-volume-developer": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12124,7 +12124,7 @@
 },
 "clairol-shimmer-lights-thermal-shine-spray": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12141,7 +12141,7 @@
 },
 "clairol-textures-tones-hair-dye-ammonia-free-permanent-hair-color-creme": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -12163,7 +12163,7 @@
 },
 "classic": {
 "brands": [
-"shop-68"
+"ghost-bond"
 ],
 "cp": "",
 "dept": "products",
@@ -12180,7 +12180,7 @@
 },
 "classic-oil-sheen-spray": {
 "brands": [
-"shop-88"
+"pro-line"
 ],
 "cp": "",
 "dept": "products",
@@ -12197,7 +12197,7 @@
 },
 "clay-and-charcoal-conditioner": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -12214,7 +12214,7 @@
 },
 "clay-and-charcoal-shampoo": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -12231,7 +12231,7 @@
 },
 "clean-life-no-rinse-body-bath": {
 "brands": [
-"shop-130"
+"clean-life"
 ],
 "cp": "",
 "dept": "products",
@@ -12312,7 +12312,7 @@
 },
 "clubman-jeris-osage-rub": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12329,7 +12329,7 @@
 },
 "clubman-moustache-wax-brown": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12346,7 +12346,7 @@
 },
 "clubman-pinaud-2-in-1-beard-conditioner": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12363,7 +12363,7 @@
 },
 "clubman-pinaud-beard-balm": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12380,7 +12380,7 @@
 },
 "clubman-pinaud-cologne-citrus-musk": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12397,7 +12397,7 @@
 },
 "clubman-pinaud-greaseless-hair-tonic": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12414,7 +12414,7 @@
 },
 "clubman-pinaud-lime-sec-cologne": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12431,7 +12431,7 @@
 },
 "clubman-pinaud-reserve-whiskey-woods-finest-powder": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -12448,7 +12448,7 @@
 },
 "cocoa-butter-body-oil": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12465,7 +12465,7 @@
 },
 "cocoa-butter-cream": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12484,7 +12484,7 @@
 },
 "cocoa-butter-for-hair-skin": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12501,7 +12501,7 @@
 },
 "cocoa-butter-soap": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -12518,7 +12518,7 @@
 },
 "cocoa-butter-stick": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12535,7 +12535,7 @@
 },
 "cococare-100-cocoa-butter-the-yellow-stick": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12552,7 +12552,7 @@
 },
 "cococare-100-coconut-oil": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12569,7 +12569,7 @@
 },
 "cococare-shea-butter-moisturizing-stick": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12586,7 +12586,7 @@
 },
 "coconut-and-hibiscus-curl-and-shine-conditioner": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12605,7 +12605,7 @@
 },
 "coconut-and-hibiscus-curl-and-shine-hair-masque": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12622,7 +12622,7 @@
 },
 "coconut-and-hibiscus-curl-and-shine-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12641,7 +12641,7 @@
 },
 "coconut-and-hibiscus-curl-enhancing-smoothie": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12658,7 +12658,7 @@
 },
 "coconut-and-hibiscus-curl-moisture-co-wash": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12675,7 +12675,7 @@
 },
 "coconut-and-hibiscus-hold-and-shine-moisture-mist": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12692,7 +12692,7 @@
 },
 "coconut-hibiscus-curl-shine-masque": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -12709,7 +12709,7 @@
 },
 "coconut-milk-shine-hold-mist": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -12726,7 +12726,7 @@
 },
 "coconut-moisturizing-oil": {
 "brands": [
-"shop-53"
+"cococare"
 ],
 "cp": "",
 "dept": "products",
@@ -12743,7 +12743,7 @@
 },
 "coconut-oil": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -12760,7 +12760,7 @@
 },
 "coconut-oil-1": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -12777,7 +12777,7 @@
 },
 "coconut-shea-oil-5n1-miracle-styling-cream": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -12794,7 +12794,7 @@
 },
 "coconut-shea-oil-activate-me-curl-activator": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -12811,7 +12811,7 @@
 },
 "coconut-shea-pil-twist-me-curl-styling-pudding": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -12847,7 +12847,7 @@
 },
 "color-oops-protein-kit": {
 "brands": [
-"shop-54"
+"color-oops"
 ],
 "cp": "",
 "dept": "products",
@@ -12881,7 +12881,7 @@
 },
 "colorsilk-moisture-hair-color": {
 "brands": [
-"shop-92"
+"revlon"
 ],
 "cp": "",
 "dept": "products",
@@ -12920,7 +12920,7 @@
 },
 "comb-thru-softener": {
 "brands": [
-"shop-88"
+"pro-line"
 ],
 "cp": "",
 "dept": "products",
@@ -12937,7 +12937,7 @@
 },
 "comb-thru-texturizer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -12957,7 +12957,7 @@
 },
 "comb-thru-wave-keeper": {
 "brands": [
-"shop-88"
+"pro-line"
 ],
 "cp": "",
 "dept": "products",
@@ -12974,7 +12974,7 @@
 },
 "complexion-soap": {
 "brands": [
-"shop-34"
+"ambi"
 ],
 "cp": "",
 "dept": "products",
@@ -12991,7 +12991,7 @@
 },
 "conditioning-shampoo": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -13008,7 +13008,7 @@
 },
 "conditioning-shampoo-1": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -13025,7 +13025,7 @@
 },
 "conditioning-shining-gel": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -13059,7 +13059,7 @@
 },
 "control-wig-spray-3-in-1-4oz": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -13128,7 +13128,7 @@
 },
 "cover-your-gray-color-comb-black": {
 "brands": [
-"shop-55"
+"cover-your-gray"
 ],
 "cp": "",
 "dept": "products",
@@ -13145,7 +13145,7 @@
 },
 "cover-your-gray-cover-up-stick-in-black": {
 "brands": [
-"shop-55"
+"cover-your-gray"
 ],
 "cp": "",
 "dept": "products",
@@ -13162,7 +13162,7 @@
 },
 "cover-your-gray-root-touch-up-sponge-applicator-black": {
 "brands": [
-"shop-55"
+"cover-your-gray"
 ],
 "cp": "",
 "dept": "products",
@@ -13179,7 +13179,7 @@
 },
 "creamy-aloe-shampoo": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -13199,7 +13199,7 @@
 },
 "creme-of-nature-argan-oil-for-natural-hair-creamy-hydration-co-wash-conditioner": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13216,7 +13216,7 @@
 },
 "creme-of-nature-argan-oil-hydrating-curl-detangler-leave-in-conditioner-4-23-fl": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13233,7 +13233,7 @@
 },
 "creme-of-nature-argan-oil-intensive-conditioning-treatment-packette": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13250,7 +13250,7 @@
 },
 "creme-of-nature-argan-oil-maximun-hold-styling-snot-gel-gel": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13267,7 +13267,7 @@
 },
 "creme-of-nature-argan-oil-replenishing-sheen-spray": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13284,7 +13284,7 @@
 },
 "creme-of-nature-argan-oil-smooth-shine-blow-out-creme": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13301,7 +13301,7 @@
 },
 "creme-of-nature-butter-blend-flaxseed-curl-definer-booster-12-oz": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13318,7 +13318,7 @@
 },
 "creme-of-nature-butter-blend-flaxseed-double-duty-detangle-rinse-leave-in": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13335,7 +13335,7 @@
 },
 "creme-of-nature-butter-blend-flaxseed-double-duty-detangle-slip-shampoo": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13352,7 +13352,7 @@
 },
 "creme-of-nature-moisture-rich-liquid-hair-color-kit": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13375,7 +13375,7 @@
 },
 "creme-of-nature-pure-honey-hair-food-mask": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13392,7 +13392,7 @@
 },
 "creme-of-nature-pure-honey-hair-food-pure-delight-sulfate-free-cleanser": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13409,7 +13409,7 @@
 },
 "creme-of-nature-pure-honey-hydrating-color-boost-semi-permanent-hair-color": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13429,7 +13429,7 @@
 },
 "creme-of-nature-pure-honey-intense-hydration-treatment-hair-mask": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13446,7 +13446,7 @@
 },
 "creme-of-nature-pure-honey-moisturizing-dry-defense-shampoo-for-dry-hair": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13463,7 +13463,7 @@
 },
 "creme-of-nature-pure-honey-smoothing-frizz-control": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13480,7 +13480,7 @@
 },
 "creme-of-nature-pure-honey-strengthening-hair-mask": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13497,7 +13497,7 @@
 },
 "creme-of-nature-pure-honey-styling-mousse": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -13531,7 +13531,7 @@
 },
 "curl-styling-milk": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -13718,7 +13718,7 @@
 },
 "curly-kids-creamy-curl-defining-lotion": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -13735,7 +13735,7 @@
 },
 "curly-kids-mixed-hair-haircare-custard-for-kids": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -13752,7 +13752,7 @@
 },
 "curlykids-honey-wash-condish": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -13769,7 +13769,7 @@
 },
 "curlykids-mixed-texture-haircare-culy-oil-sheen-mist-spray": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -13816,7 +13816,7 @@
 },
 "custard-gelee": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -13929,7 +13929,7 @@
 },
 "daily-curl-hydrator-curl-collection": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -13946,7 +13946,7 @@
 },
 "dark-and-lovely-anti-reversion-edge-sleeker-wand": {
 "brands": [
-"shop-58"
+"dark-and-lovely"
 ],
 "cp": "",
 "dept": "products",
@@ -13963,7 +13963,7 @@
 },
 "dark-and-lovely-uplift-hair-bleach-kit-hair-dye-bleach-blonde": {
 "brands": [
-"shop-58"
+"dark-and-lovely"
 ],
 "cp": "",
 "dept": "products",
@@ -13980,7 +13980,7 @@
 },
 "dark-lovely-triple-nourished-silkening-relaxer": {
 "brands": [
-"shop-58"
+"dark-and-lovely"
 ],
 "cp": "",
 "dept": "products",
@@ -14015,7 +14015,7 @@
 },
 "dax-hair-wax-strong-hold-light-shine": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -14032,7 +14032,7 @@
 },
 "dax-high-tight-awesome-hold": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -14049,7 +14049,7 @@
 },
 "dax-neat-waves-hair-dress": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -14066,7 +14066,7 @@
 },
 "dax-short-and-neat-light-hair-dress": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -14083,7 +14083,7 @@
 },
 "dax-super-neat-hair-cream": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -14100,7 +14100,7 @@
 },
 "deep-conditioning-treatment": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -14170,7 +14170,7 @@
 },
 "demert-wig-weave-detangler": {
 "brands": [
-"shop-60"
+"demert"
 ],
 "cp": "",
 "dept": "products",
@@ -14202,7 +14202,7 @@
 },
 "design-essential-herbal-pre-wash-intense-repair-masque": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14219,7 +14219,7 @@
 },
 "design-essentials-agave-lavender-blow-dry-heat-shield": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14236,7 +14236,7 @@
 },
 "design-essentials-agave-lavender-moisturizing-hair-bath-sulfate-free-shampoo": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14253,7 +14253,7 @@
 },
 "design-essentials-almond-avocado-daily-curl-revitalizer": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14270,7 +14270,7 @@
 },
 "design-essentials-almond-avocado-moisturizing-lotion": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14287,7 +14287,7 @@
 },
 "design-essentials-chebe-anti-breakage-moisture-retention-shampoo": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14304,7 +14304,7 @@
 },
 "design-essentials-chebe-anti-breakage-moisturizing-leave-in-conditioner": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14321,7 +14321,7 @@
 },
 "design-essentials-chebe-strengthening-curl-perfecting-mousse": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14338,7 +14338,7 @@
 },
 "design-essentials-moroccan-argan-oil-finishing-shine-spray": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14355,7 +14355,7 @@
 },
 "design-essentials-natural-almond-avocado-nourishing-co-wash": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14372,7 +14372,7 @@
 },
 "design-essentials-natural-almond-avocado-overnight-recovery-treatment": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14389,7 +14389,7 @@
 },
 "design-essentials-natural-anti-frizz-moisturizing-finishing-spray": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14406,7 +14406,7 @@
 },
 "design-essentials-natural-curl-stretching-creme": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14423,7 +14423,7 @@
 },
 "design-essentials-natural-twist-set-setting-lotion-almond-avocado": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14440,7 +14440,7 @@
 },
 "design-essentials-wigs-extensions-finishing-thermal-serum": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14457,7 +14457,7 @@
 },
 "design-essentials-wigs-extensions-sulfate-free-conditioning-shampoo": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -14474,7 +14474,7 @@
 },
 "designing-spritz-extreme-hold": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -14491,7 +14491,7 @@
 },
 "designing-spritz-firm-hold": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -14508,7 +14508,7 @@
 },
 "detangling-co-wash": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -14525,7 +14525,7 @@
 },
 "detangling-hydration-shampoo": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -15445,7 +15445,7 @@
 },
 "doo-gro-hair-vitalizer-triple-strength": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -15462,7 +15462,7 @@
 },
 "doo-gro-mega-long-extreme-strengthening-hair-oil": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -15479,7 +15479,7 @@
 },
 "doo-gro-mega-long-hair-vitalizer": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -15549,7 +15549,7 @@
 },
 "dr-miracle-daily-anti-breakage-strengthing-creme": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -15566,7 +15566,7 @@
 },
 "dr-miracle-s-feel-it-formula-deep-conditioning-treatment": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -15583,7 +15583,7 @@
 },
 "dr-miracle-s-strong-healthy-detangling-pre-shampoo-treatment": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -15600,7 +15600,7 @@
 },
 "dr-miracle-s-strong-healthy-hydrating-strengthening-deep-conditioner": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -15617,7 +15617,7 @@
 },
 "dr-miracle-s-strong-healthy-restoring-hair-scalp-oil": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -15634,7 +15634,7 @@
 },
 "dr-miracles-deep-conditioning-treatment-super-strength": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -15668,7 +15668,7 @@
 },
 "dream-kids-olive-miracle-braid-spray": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -15685,7 +15685,7 @@
 },
 "dream-kids-olive-miracle-detangling-conditioner": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -15702,7 +15702,7 @@
 },
 "dream-kids-olive-miracle-detangling-shampoo": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -15719,7 +15719,7 @@
 },
 "dream-kids-olive-miracle-oil-moisturizer": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -15736,7 +15736,7 @@
 },
 "dream-kids-olive-miracle-smooth-edges": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -16072,7 +16072,7 @@
 },
 "dual-no-lye-relaxer-regular": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -16368,7 +16368,7 @@
 },
 "eco-style-black-castor-and-flaxseed-oil-styling-gel": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -16387,7 +16387,7 @@
 },
 "eco-style-coconut-oil-styling-gel": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -16406,7 +16406,7 @@
 },
 "eco-style-ecoco-eco-style-gel-cannabis-sativa-seed-oil": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -16425,7 +16425,7 @@
 },
 "edge-control": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -16442,7 +16442,7 @@
 },
 "edge-control-1": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -16459,7 +16459,7 @@
 },
 "edge-holding-gel": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -16476,7 +16476,7 @@
 },
 "edge-stay-gel": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -16493,7 +16493,7 @@
 },
 "edgewax": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -16642,7 +16642,7 @@
 },
 "essential-travel-kit": {
 "brands": [
-"shop-49"
+"care-free-curl"
 ],
 "cp": "",
 "dept": "products",
@@ -16680,7 +16680,7 @@
 },
 "excellence-by-l-oreal-hicolor-blacks-for-dark-hair-only": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -16702,7 +16702,7 @@
 },
 "excellence-by-l-oreal-hicolor-blonde-hilights": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -16725,7 +16725,7 @@
 },
 "excellence-by-l-oreal-hicolor-browns-for-dark-hair-only": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -16748,7 +16748,7 @@
 },
 "excellence-by-l-oreal-hicolor-red-hilights-for-dark-hair-only": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -16771,7 +16771,7 @@
 },
 "excellence-by-l-oreal-hicolor-violets-for-dark-hair-only": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -16879,7 +16879,7 @@
 },
 "fair-white-original-dark-spot-remover": {
 "brands": [
-"fair-white"
+"fair-and-white"
 ],
 "cp": "",
 "dept": "products",
@@ -16896,7 +16896,7 @@
 },
 "fantasia-heat-protector-smooth-blowout-lotion": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -16913,7 +16913,7 @@
 },
 "fantasia-ic-hair-polisher-daily-hair-treatment-aloe": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -16930,7 +16930,7 @@
 },
 "fantasia-ic-hair-polisher-olive-firm-hold-spritz-hairspray": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -16947,7 +16947,7 @@
 },
 "fantasia-ic-hair-polisher-olive-styling-gel": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -16964,7 +16964,7 @@
 },
 "fantasia-ic-hair-polisher-styling-gel": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -16997,7 +16997,7 @@
 },
 "fine-grooming-beard-balm": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17014,7 +17014,7 @@
 },
 "fine-grooming-beard-oil": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17031,7 +17031,7 @@
 },
 "fine-grooming-beard-wash": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17048,7 +17048,7 @@
 },
 "finest-talc-powder": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -17083,7 +17083,7 @@
 },
 "fix-it-super-hold-wig-grip-spray-infused-with-castor-oil-for-strengthening-hai": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -17100,7 +17100,7 @@
 },
 "flaxseed-fix-my-hair-repair-conditioning-masque": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -17117,7 +17117,7 @@
 },
 "flaxseed-soft-all-over-multi-purpose-oil": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -17150,7 +17150,7 @@
 },
 "foam-wrapping-lotion": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -17167,7 +17167,7 @@
 },
 "foaming-mousse": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -17184,7 +17184,7 @@
 },
 "free-flow-charcoal-mint-shampoo": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17201,7 +17201,7 @@
 },
 "free-flow-instant-moisturizer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17218,7 +17218,7 @@
 },
 "free-flow-leave-in-conditioner": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17279,7 +17279,7 @@
 },
 "fro-babies-hair-curls-a-poppin-souffle-8-oz": {
 "brands": [
-"shop-131"
+"fro-babies-hair"
 ],
 "cp": "",
 "dept": "products",
@@ -17296,7 +17296,7 @@
 },
 "fro-babies-hair-detangle-me-baby-leave-in-conditioner-12-oz": {
 "brands": [
-"shop-131"
+"fro-babies-hair"
 ],
 "cp": "",
 "dept": "products",
@@ -17313,7 +17313,7 @@
 },
 "fro-babies-hair-honey-bubbles-moisturizing-shampoo-12-oz": {
 "brands": [
-"shop-131"
+"fro-babies-hair"
 ],
 "cp": "",
 "dept": "products",
@@ -17330,7 +17330,7 @@
 },
 "fro-babies-hair-so-super-soft-after-shampoo-conditioner-12-oz": {
 "brands": [
-"shop-131"
+"fro-babies-hair"
 ],
 "cp": "",
 "dept": "products",
@@ -17347,7 +17347,7 @@
 },
 "frobabies-hair-puffy-hold-me-down-baby-gelle": {
 "brands": [
-"shop-131"
+"fro-babies-hair"
 ],
 "cp": "",
 "dept": "products",
@@ -17451,7 +17451,7 @@
 },
 "ghost-buster-wig-adhesive-remover-safe-and-easy-removal-spray": {
 "brands": [
-"shop-68"
+"ghost-bond"
 ],
 "cp": "",
 "dept": "products",
@@ -17468,7 +17468,7 @@
 },
 "ghostbond-glow-up-revolutionary-wig-glue": {
 "brands": [
-"shop-68"
+"ghost-bond"
 ],
 "cp": "",
 "dept": "products",
@@ -17485,7 +17485,7 @@
 },
 "gig-student-starter-kit": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17502,7 +17502,7 @@
 },
 "gigi-all-purpose-honee": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17519,7 +17519,7 @@
 },
 "gigi-facial-honee-hair-removal-wax-for-delicate-skin-14-oz": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17536,7 +17536,7 @@
 },
 "gigi-hair-removal-strips-for-the-body-pre-waxed-with-gigi-all-purpose-honee-fo": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17553,7 +17553,7 @@
 },
 "gigi-hard-wax-beads-infused-with-soothing-azulene": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17570,7 +17570,7 @@
 },
 "gigi-honee-wax-applicators-large-100-count": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17587,7 +17587,7 @@
 },
 "gigi-large-cloth-epilating-strips-for-arms-legs-chest-and-back-hair-waxing": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17604,7 +17604,7 @@
 },
 "gigi-lavender-infused-paraffin": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17621,7 +17621,7 @@
 },
 "gigi-milk-honee-wax": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17638,7 +17638,7 @@
 },
 "gigi-natural-muslin-and-spatula-combo": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17655,7 +17655,7 @@
 },
 "gigi-paraffin-bath": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17672,7 +17672,7 @@
 },
 "gigi-peach-infused-paraffin": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17689,7 +17689,7 @@
 },
 "gigi-small-natural-muslin-epilating-strips-for-hair-waxing-hair-removal-100-s": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17706,7 +17706,7 @@
 },
 "gigi-warmer-mini-honee": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17723,7 +17723,7 @@
 },
 "gigi-wax-off-wax-remover-for-the-skin": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -17740,7 +17740,7 @@
 },
 "glosser-bonus": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -17757,7 +17757,7 @@
 },
 "glued-blasting-freeze-spray": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -17776,7 +17776,7 @@
 },
 "glued-spiking-glue": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -17796,7 +17796,7 @@
 },
 "glued-spray-wax-2-in-1": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -17813,7 +17813,7 @@
 },
 "glued-styling-gel-ultra": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -17832,7 +17832,7 @@
 },
 "goddess-strength-hair-scalp-oil": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -18216,7 +18216,7 @@
 },
 "gold-series-curl-defining-pudding": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -18233,7 +18233,7 @@
 },
 "gold-series-from-pantene-sulfate-free-deep-hydrating-co-wash-with-argan-oil-for": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -18362,7 +18362,7 @@
 },
 "got-2b-unglued-flash-glue-remover": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -18382,7 +18382,7 @@
 },
 "got-2bglued-bonding-glue-6oz": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -18402,7 +18402,7 @@
 },
 "got2b-2-in-1-smooth-hold-mousse": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -18419,7 +18419,7 @@
 },
 "got2b-curled-flexible-curl-foam": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -18436,7 +18436,7 @@
 },
 "got2b-glued-brows-edges-gel": {
 "brands": [
-"got-2-b"
+"got2b"
 ],
 "cp": "",
 "dept": "products",
@@ -18483,7 +18483,7 @@
 },
 "grapeseed-frizz-patrol-anti-poof-setting-mousse": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -18500,7 +18500,7 @@
 },
 "grapeseed-power-wash-moisture-clarifying-shampoo": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -18517,7 +18517,7 @@
 },
 "grapeseed-rescued-thirst-quenching-recovery-conditioner": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -18534,7 +18534,7 @@
 },
 "grapeseed-shine-boss-refreshing-sheen-mist": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -18551,7 +18551,7 @@
 },
 "greaseless-holding-hair-dress": {
 "brands": [
-"shop-64"
+"duke"
 ],
 "cp": "",
 "dept": "products",
@@ -18585,7 +18585,7 @@
 },
 "gro-complex-3000-creme-hair-dress": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -18602,7 +18602,7 @@
 },
 "grow-strong-strengthening-treatment": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -18619,7 +18619,7 @@
 },
 "growth-oil": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -18736,7 +18736,7 @@
 },
 "h-c-black-brown": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18753,7 +18753,7 @@
 },
 "h-c-blue-black": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18770,7 +18770,7 @@
 },
 "h-c-dark-brown": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18787,7 +18787,7 @@
 },
 "h-c-dark-chestnut": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18804,7 +18804,7 @@
 },
 "h-c-deep-burgundy": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18821,7 +18821,7 @@
 },
 "h-c-medium-chestnut": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18838,7 +18838,7 @@
 },
 "h-c-oriental-black": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18855,7 +18855,7 @@
 },
 "h-c-rich-medium-brown": {
 "brands": [
-"shop-42"
+"bigen"
 ],
 "cp": "",
 "dept": "products",
@@ -18872,7 +18872,7 @@
 },
 "hair-and-scalp-green-bergamot": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -18889,7 +18889,7 @@
 },
 "hair-color-kit": {
 "brands": [
-"shop-58"
+"dark-and-lovely"
 ],
 "cp": "",
 "dept": "products",
@@ -18912,7 +18912,7 @@
 },
 "hair-color-remover": {
 "brands": [
-"shop-65"
+"dy-zoff"
 ],
 "cp": "",
 "dept": "products",
@@ -18929,7 +18929,7 @@
 },
 "hair-color-remover-extra-conditioning": {
 "brands": [
-"shop-54"
+"color-oops"
 ],
 "cp": "",
 "dept": "products",
@@ -18946,7 +18946,7 @@
 },
 "hair-color-remover-extra-strength": {
 "brands": [
-"shop-54"
+"color-oops"
 ],
 "cp": "",
 "dept": "products",
@@ -18963,7 +18963,7 @@
 },
 "hair-color-remover-lotion": {
 "brands": [
-"shop-65"
+"dy-zoff"
 ],
 "cp": "",
 "dept": "products",
@@ -18980,7 +18980,7 @@
 },
 "hair-dress-blue-conditioner": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -18997,7 +18997,7 @@
 },
 "hair-meds-intensive-spot-serum": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -19014,7 +19014,7 @@
 },
 "hair-milk-cleansing-conditioner": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -19031,7 +19031,7 @@
 },
 "hair-milk-curl-smoother": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -19048,7 +19048,7 @@
 },
 "hair-milk-hydrate-protect-leave-in-conditioner": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -19065,7 +19065,7 @@
 },
 "hair-milk-leave-in-detangler": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -19082,7 +19082,7 @@
 },
 "hair-milk-original-leave-in-moisturizer": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -19099,7 +19099,7 @@
 },
 "hair-milk-refresher-spray": {
 "brands": [
-"shop-50"
+"carols-daughter"
 ],
 "cp": "",
 "dept": "products",
@@ -19116,7 +19116,7 @@
 },
 "hair-milk-silkening-conditioner": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -19133,7 +19133,7 @@
 },
 "hair-milk-smoothing-edges-creme": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -19150,7 +19150,7 @@
 },
 "hair-milk-soothing-scalp-balm": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -19167,7 +19167,7 @@
 },
 "hair-polisher-heat-protector-spray": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -19186,7 +19186,7 @@
 },
 "hair-polisher-heat-protector-styling-cream": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -19203,7 +19203,7 @@
 },
 "hair-polisher-spritz-super-hold-bonus": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -19220,7 +19220,7 @@
 },
 "hair-polisher-styling-foam-bonus": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -19237,7 +19237,7 @@
 },
 "hair-polisher-styling-gel-aloe": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -19254,7 +19254,7 @@
 },
 "hair-scalp-nourishment-original": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -19286,7 +19286,7 @@
 },
 "hairdress-wave-groom": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -19575,7 +19575,7 @@
 },
 "he-mane-choice-doesn-t-get-much-butter-than-this-daily-hair-dressing-hair": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -19592,7 +19592,7 @@
 },
 "hea-moisture-coconut-and-hibiscus-curl-enhancing-smoothie": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -19640,7 +19640,7 @@
 },
 "heat-protector-spray": {
 "brands": [
-"shop-91"
+"remi"
 ],
 "cp": "",
 "dept": "products",
@@ -19657,7 +19657,7 @@
 },
 "herbal-complex-4-hair-scalp-treatment": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -19674,7 +19674,7 @@
 },
 "herbal-gro-regular": {
 "brands": [
-"shop-81"
+"mane-n-tail"
 ],
 "cp": "",
 "dept": "products",
@@ -19951,7 +19951,7 @@
 },
 "hicks-total-transformations-hicks-edges-gel": {
 "brands": [
-"shop-71"
+"hicks"
 ],
 "cp": "",
 "dept": "products",
@@ -19968,7 +19968,7 @@
 },
 "high-time-dare-to-be-bald-high-sheen-moisturizing-scalp-lotion": {
 "brands": [
-"shop-73"
+"high-time"
 ],
 "cp": "",
 "dept": "products",
@@ -19985,7 +19985,7 @@
 },
 "high-time-dare-to-be-bald-moisturizing-lotion": {
 "brands": [
-"shop-73"
+"high-time"
 ],
 "cp": "",
 "dept": "products",
@@ -20002,7 +20002,7 @@
 },
 "high-time-dare-to-be-bald-shave-cream": {
 "brands": [
-"shop-73"
+"high-time"
 ],
 "cp": "",
 "dept": "products",
@@ -20036,7 +20036,7 @@
 },
 "honey-ginger-edge-gel": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -20069,7 +20069,7 @@
 },
 "hot-gro-hair-scalp-treatment": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -20086,7 +20086,7 @@
 },
 "hot-six-oil-6-in-one": {
 "brands": [
-"shop-32"
+"african-royale"
 ],
 "cp": "",
 "dept": "products",
@@ -20103,7 +20103,7 @@
 },
 "hot-six-oil-mist-hair-body": {
 "brands": [
-"shop-32"
+"african-royale"
 ],
 "cp": "",
 "dept": "products",
@@ -20120,7 +20120,7 @@
 },
 "hypoallergenic-conditioner": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -20137,7 +20137,7 @@
 },
 "hypoallergenic-shampoo": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -20627,7 +20627,7 @@
 },
 "ic-fantasia-frizz-buster-humidity-resistant-moisturizing-hair-serum": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -20644,7 +20644,7 @@
 },
 "ic-fantasia-frizz-buster-straightening-gel": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -20661,7 +20661,7 @@
 },
 "ic-fantasia-frizz-buster-styling-foam": {
 "brands": [
-"fantasia-ic"
+"ic-fantasia"
 ],
 "cp": "",
 "dept": "products",
@@ -20762,7 +20762,7 @@
 },
 "instant-detangling-therapy": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -20819,7 +20819,7 @@
 },
 "island-oil": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -20989,7 +20989,7 @@
 },
 "jamaican-black-castor-oil-anti-breakage-spray": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -21006,7 +21006,7 @@
 },
 "jamaican-black-castor-oil-serum": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -21023,7 +21023,7 @@
 },
 "jamaican-black-castor-oil-treatment-mask": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -21040,7 +21040,7 @@
 },
 "jamaican-mango-lime-black-castor-oil-argan": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21057,7 +21057,7 @@
 },
 "jamaican-mango-lime-black-castor-oil-paraben-free-conditioner": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21074,7 +21074,7 @@
 },
 "jamaican-mango-lime-black-castor-oil-sulfate-free-shampoo": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21091,7 +21091,7 @@
 },
 "jamaican-mango-lime-blax-black-wax": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21108,7 +21108,7 @@
 },
 "jamaican-mango-lime-braid-refresher": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21125,7 +21125,7 @@
 },
 "jamaican-mango-lime-cactus-oil": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21142,7 +21142,7 @@
 },
 "jamaican-mango-lime-cactus-oil-serum": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21159,7 +21159,7 @@
 },
 "jamaican-mango-lime-coconut-water-lime-styling-gel": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21176,7 +21176,7 @@
 },
 "jamaican-mango-lime-extra-hold-easy-braid-jel": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21193,7 +21193,7 @@
 },
 "jamaican-mango-lime-foams-braid-your-way": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21210,7 +21210,7 @@
 },
 "jamaican-mango-lime-hair-n-cense": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21227,7 +21227,7 @@
 },
 "jamaican-mango-lime-island-oil-styling-gel": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21244,7 +21244,7 @@
 },
 "jamaican-mango-lime-jamaican-black-castor-oil-vitamins-a-d-e-formula": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21261,7 +21261,7 @@
 },
 "jamaican-mango-lime-protein-conditioner-moisturizing": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21278,7 +21278,7 @@
 },
 "jamaican-mango-lime-quick-easy-braid-takedown": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21295,7 +21295,7 @@
 },
 "jamaican-mango-lime-shea-butter-conditioning-shine": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21312,7 +21312,7 @@
 },
 "jamaican-mango-lime-shine-a-loc": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21329,7 +21329,7 @@
 },
 "jamaican-mango-lime-tingle-shampoo": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -21365,7 +21365,7 @@
 },
 "jbco-curling-creme-brand-as-i-am": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -21416,7 +21416,7 @@
 },
 "jojoba-hot-oil-treatment": {
 "brands": [
-"shop-90"
+"queen-helene"
 ],
 "cp": "",
 "dept": "products",
@@ -21465,7 +21465,7 @@
 },
 "just-5-hair-color": {
 "brands": [
-"shop-75"
+"just-5"
 ],
 "cp": "",
 "dept": "products",
@@ -21485,7 +21485,7 @@
 },
 "just-for-me-5-in-1-wonder-spray": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21502,7 +21502,7 @@
 },
 "just-for-me-braiding-twisting-grip-glaze": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21519,7 +21519,7 @@
 },
 "just-for-me-curl-peace-curl-coil-cream": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21536,7 +21536,7 @@
 },
 "just-for-me-curl-peace-soft-curls-foaming-mousse": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21553,7 +21553,7 @@
 },
 "just-for-me-moisture-rich-styling-smoothie": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21570,7 +21570,7 @@
 },
 "just-for-me-natural-hair-milk-oil-moisturizing-lotion": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21587,7 +21587,7 @@
 },
 "just-for-me-nourishing-leave-in-conditioner": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -21646,7 +21646,7 @@
 },
 "kaledioscope-miracle-drops-extra-strength": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21663,7 +21663,7 @@
 },
 "kaledioscope-soul-fed-marshmallow-leave-in-conditioner": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21680,7 +21680,7 @@
 },
 "kaledioscope-soul-fed-pecan-pie-growth-booster-oil": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21697,7 +21697,7 @@
 },
 "kalediscope-miracle-drops-coconut-oil": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21714,7 +21714,7 @@
 },
 "kaleidocolors-violet-packette": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -21731,7 +21731,7 @@
 },
 "kaleidoscope-funk-dafied-smoothing-braid-scalp-spray": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21748,7 +21748,7 @@
 },
 "kaleidoscope-kids-miracle-curls-cream-12-oz-curl-enhancing-all-hair-types": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21765,7 +21765,7 @@
 },
 "kaleidoscope-kids-miracle-detangling-moisturizing-conditioner-12oz-all-hair-typ": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21782,7 +21782,7 @@
 },
 "kaleidoscope-kids-miracle-spray-leave-in-conditioner-12-oz-moisturizing-all-ha": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21799,7 +21799,7 @@
 },
 "kaleidoscope-kids-miracle-wash-detangling-shampoo-12-oz": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21816,7 +21816,7 @@
 },
 "kaleidoscope-miracle-drops-3-minute-mask": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21833,7 +21833,7 @@
 },
 "kaleidoscope-miracle-drops-conditioner": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21850,7 +21850,7 @@
 },
 "kaleidoscope-miracle-drops-edge-pomade-2-in-1-edge-control-gel": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21867,7 +21867,7 @@
 },
 "kaleidoscope-miracle-drops-for-kids-hair-and-scalp-oil": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21884,7 +21884,7 @@
 },
 "kaleidoscope-miracle-drops-leave-in": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21901,7 +21901,7 @@
 },
 "kaleidoscope-miracle-drops-original": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21918,7 +21918,7 @@
 },
 "kaleidoscope-miracle-drops-shampoo": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21935,7 +21935,7 @@
 },
 "kaleidoscope-miracle-drops-styler-gel": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21952,7 +21952,7 @@
 },
 "kaleidoscope-miracle-drops-styling-foam": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21969,7 +21969,7 @@
 },
 "kaleidoscope-so-so-slick-braid-grip-gel": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -21986,7 +21986,7 @@
 },
 "kaleidoscope-soul-fed-cranberry-deep-conditioner": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22003,7 +22003,7 @@
 },
 "kaleidoscope-soul-fed-mac-n-clean-sulfate-free-shampoo": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22020,7 +22020,7 @@
 },
 "kaleidoscope-soul-fed-peach-cobbler-gel-styler": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22037,7 +22037,7 @@
 },
 "kaleidoscope-theraputic-detox-shampoo": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22054,7 +22054,7 @@
 },
 "kaleidoscope-theraputic-nourishing-conditioner": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22071,7 +22071,7 @@
 },
 "kaleidoscope-theraputic-the-answer-anti-shedding-curl-cream": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22088,7 +22088,7 @@
 },
 "kaleidoscope-unrestricted-braid-loc-butter": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22105,7 +22105,7 @@
 },
 "kaleidoscope-what-chu-like-cleansing-apple-cider-vinegar-rinse": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22122,7 +22122,7 @@
 },
 "kaleidoscope-yo-fav-wrapper-mousse": {
 "brands": [
-"kaleidoscope"
+"kalediscope"
 ],
 "cp": "",
 "dept": "products",
@@ -22139,7 +22139,7 @@
 },
 "kc-semi-permanent-crimson": {
 "brands": [
-"shop-127"
+"kiss-color-and-care"
 ],
 "cp": "",
 "dept": "products",
@@ -22424,7 +22424,7 @@
 },
 "kids-org-2-in-1-detangler": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22441,7 +22441,7 @@
 },
 "kids-org-gro-strong-triple-action": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22458,7 +22458,7 @@
 },
 "kids-org-growth-oil-remedy": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22475,7 +22475,7 @@
 },
 "kids-org-protein-hair-nutrition-conditioner": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22492,7 +22492,7 @@
 },
 "kids-org-protein-vitamin-hair-scalp-remedy": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22509,7 +22509,7 @@
 },
 "kids-org-s-b-conditioning-shampoo": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22526,7 +22526,7 @@
 },
 "kids-org-s-b-detangling-moist-lotion": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -22869,7 +22869,7 @@
 },
 "kiss-colors-powder-lightener": {
 "brands": [
-"shop-127"
+"kiss-color-and-care"
 ],
 "cp": "",
 "dept": "products",
@@ -22887,7 +22887,7 @@
 },
 "kiss-colors-powder-lightener-8-oz": {
 "brands": [
-"shop-127"
+"kiss-color-and-care"
 ],
 "cp": "",
 "dept": "products",
@@ -22969,7 +22969,7 @@
 },
 "kiss-express-semi-permanent-complete-hair-color-kit": {
 "brands": [
-"shop-127"
+"kiss-color-and-care"
 ],
 "cp": "",
 "dept": "products",
@@ -23540,7 +23540,7 @@
 },
 "krystal-styling-gel-clear": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -23560,7 +23560,7 @@
 },
 "l-oreal-effasol-color-remover-single-packet": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -23577,7 +23577,7 @@
 },
 "l-oreal-paris-high-performance-quick-blue-powder-bleach-extra-strength-1-oz": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -23679,7 +23679,7 @@
 },
 "lady-bump-stopper-nigh-time-cream": {
 "brands": [
-"shop-73"
+"high-time"
 ],
 "cp": "",
 "dept": "products",
@@ -23746,7 +23746,7 @@
 },
 "leave-in-conditioner": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -23763,7 +23763,7 @@
 },
 "leave-in-conditioner-1": {
 "brands": [
-"shop-91"
+"remi"
 ],
 "cp": "",
 "dept": "products",
@@ -23780,7 +23780,7 @@
 },
 "leave-in-conditioner-curl-collection": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -23797,7 +23797,7 @@
 },
 "leave-in-conditioning-repair-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -24054,7 +24054,7 @@
 },
 "liquid-razor": {
 "brands": [
-"shop-51"
+"chazap"
 ],
 "cp": "",
 "dept": "products",
@@ -24095,7 +24095,7 @@
 },
 "loc-n-edge-gel-extra-hold-16-oz": {
 "brands": [
-"shop-126"
+"loc-n"
 ],
 "cp": "",
 "dept": "products",
@@ -24114,7 +24114,7 @@
 },
 "loc-n-hair-scalp-growth-oil": {
 "brands": [
-"shop-126"
+"loc-n"
 ],
 "cp": "",
 "dept": "products",
@@ -24131,7 +24131,7 @@
 },
 "loc-n-loc-braid-mousse-maximum-hold": {
 "brands": [
-"shop-126"
+"loc-n"
 ],
 "cp": "",
 "dept": "products",
@@ -24148,7 +24148,7 @@
 },
 "lock-gro": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -24201,7 +24201,7 @@
 },
 "lock-set-styling-lotion": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -24235,7 +24235,7 @@
 },
 "lock-twist-gel": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -24252,7 +24252,7 @@
 },
 "locking-creme-wax": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -24269,7 +24269,7 @@
 },
 "locking-firm-wax-resistant": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -24286,7 +24286,7 @@
 },
 "locking-gel": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -24303,7 +24303,7 @@
 },
 "locking-gel-resistant": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -24335,7 +24335,7 @@
 },
 "loreal-super-oreal-blanc-powder-bleach": {
 "brands": [
-"shop-124"
+"loreal"
 ],
 "cp": "",
 "dept": "products",
@@ -24352,7 +24352,7 @@
 },
 "lotta-body-conditioner-milk-honey-10-1-ounce-restore-me-300ml": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -24369,7 +24369,7 @@
 },
 "lotta-body-shampoo-milk-honey-10-1-ounce-restore-me-300ml": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -24386,7 +24386,7 @@
 },
 "lottabody-coconut-shea-oils-sleek-me-blowout-lotion": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -24403,7 +24403,7 @@
 },
 "luster-s-pcj-pretty-n-silky-no-lye-conditioning-creme-relaxer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24423,7 +24423,7 @@
 },
 "luster-s-pink-shortlooks-colorlaxer-color-saver-shampoo": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24440,7 +24440,7 @@
 },
 "luster-s-pink-shortlooks-gel-n": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24457,7 +24457,7 @@
 },
 "luster-s-pink-shortlooks-quench-moisture-mist": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24474,7 +24474,7 @@
 },
 "luster-s-plus-2-n-1-scalp-soother-sheen-spray": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24491,7 +24491,7 @@
 },
 "luster-s-renutrients-slick-stick": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24508,7 +24508,7 @@
 },
 "luster-s-s-curl-curl-wave-jel-activator": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24525,7 +24525,7 @@
 },
 "luster-s-shortlooks-colorlaxer-3-n-1-kit": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24545,7 +24545,7 @@
 },
 "luster-s-shortlooks-texturizer-curl-softner": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -24798,7 +24798,7 @@
 },
 "magic-collection-colorffect-neon-hair-color-wax": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -24916,7 +24916,7 @@
 },
 "magic-collection-edge-effect-professional-edge-control-gel-coconut-oil-1-oz": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -24935,7 +24935,7 @@
 },
 "magic-collection-edge-effect-professional-edge-control-gel-extreme-hold-3-38-oz": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -24954,7 +24954,7 @@
 },
 "magic-collection-edge-effect-professional-edge-control-gel-keratin-oil-3-38-oz": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -24973,7 +24973,7 @@
 },
 "magic-collection-edge-effect-professional-edge-control-gel-ultra-hold-1-oz": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -24990,7 +24990,7 @@
 },
 "magic-collection-edgeffect-gold-lux-hair-wax-stick": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25085,7 +25085,7 @@
 },
 "magic-collection-hair-bonding-glue-4oz": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25104,7 +25104,7 @@
 },
 "magic-collection-hair-bonding-glue-white": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25121,7 +25121,7 @@
 },
 "magic-collection-halo-2-in-1-lace-tint-hairline-powder": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25158,7 +25158,7 @@
 },
 "magic-collection-halo-heat-shield-serum": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25175,7 +25175,7 @@
 },
 "magic-collection-halo-heat-shield-thermal-protection-spray": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25192,7 +25192,7 @@
 },
 "magic-collection-halo-lace-tint-mousse-espresso": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25209,7 +25209,7 @@
 },
 "magic-collection-halo-lace-tint-spray": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25246,7 +25246,7 @@
 },
 "magic-collection-lock-twist-gel-extreme-performance": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25310,7 +25310,7 @@
 },
 "magic-collection-rose-water-hydrating-mist": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25343,7 +25343,7 @@
 },
 "magic-edge-effect-hair-wax-stick-pure": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25360,7 +25360,7 @@
 },
 "magic-edgeffect-tinted-fiber-edge-control-gel": {
 "brands": [
-"shop-80"
+"magic-collection"
 ],
 "cp": "",
 "dept": "products",
@@ -25434,7 +25434,7 @@
 },
 "mane-choice-the-alpha-biotin-infused-styling-gel": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -25490,7 +25490,7 @@
 },
 "mane-n-tail-hair-dressing-5-5oz": {
 "brands": [
-"shop-81"
+"mane-n-tail"
 ],
 "cp": "",
 "dept": "products",
@@ -25507,7 +25507,7 @@
 },
 "mane-n-tail-herbal-gro-conditioner-12-ounce": {
 "brands": [
-"shop-81"
+"mane-n-tail"
 ],
 "cp": "",
 "dept": "products",
@@ -25524,7 +25524,7 @@
 },
 "mane-n-tail-herbal-gro-shampoo-12-ounc": {
 "brands": [
-"shop-81"
+"mane-n-tail"
 ],
 "cp": "",
 "dept": "products",
@@ -25560,7 +25560,7 @@
 },
 "mango-shea-butter-lotion": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -25594,7 +25594,7 @@
 },
 "marianna-super-star-cream-peroxide-developer-10-volume-8-oz": {
 "brands": [
-"shop-103"
+"superstar"
 ],
 "cp": "",
 "dept": "products",
@@ -25611,7 +25611,7 @@
 },
 "marianna-super-star-cream-peroxide-developer-30-volume-8-oz": {
 "brands": [
-"shop-103"
+"superstar"
 ],
 "cp": "",
 "dept": "products",
@@ -25841,7 +25841,7 @@
 },
 "medicated-hair-vitalizer-anti-itch": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -25858,7 +25858,7 @@
 },
 "medicated-hair-vitalizer-mega-thick": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -25875,7 +25875,7 @@
 },
 "medicated-no-more-itch-gro-spray": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -25892,7 +25892,7 @@
 },
 "men-s-hair-color": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -25909,7 +25909,7 @@
 },
 "men-s-hair-color-kit": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -25978,7 +25978,7 @@
 },
 "mielle-avocado-moisturizing-hair-milk": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -25995,7 +25995,7 @@
 },
 "mielle-conditioner-moisturizing-and-detangling-pomegranate-honey": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26012,7 +26012,7 @@
 },
 "mielle-mango-and-tulsi-nourishing-leave-in-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26029,7 +26029,7 @@
 },
 "mielle-mango-tulsi-nourishing-3-in-1-serum": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26046,7 +26046,7 @@
 },
 "mielle-mango-tulsi-nourishing-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26063,7 +26063,7 @@
 },
 "mielle-mango-tulsi-nourishing-styling-gel": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26080,7 +26080,7 @@
 },
 "mielle-moisture-rx-hawaiian-ginger-moisturizing-and-anti-breakage-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26097,7 +26097,7 @@
 },
 "mielle-organics-brazilian-curly-cocktail-curl-mousse-with-babassu": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26114,7 +26114,7 @@
 },
 "mielle-organics-mango-tulsi-nourishing-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26131,7 +26131,7 @@
 },
 "mielle-organics-moisture-rx-hawaiian-ginger-hair-butter": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26148,7 +26148,7 @@
 },
 "mielle-organics-mongongo-hydrating-hair-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26165,7 +26165,7 @@
 },
 "mielle-organics-mongongo-oil-pomade-to-oil-treatment": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26182,7 +26182,7 @@
 },
 "mielle-organics-pomegranate-and-honey-twisting-souffle": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26199,7 +26199,7 @@
 },
 "mielle-organics-pomegranate-honey-coil-sculpting-custard": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26216,7 +26216,7 @@
 },
 "mielle-organics-pomegranate-honey-curl-refreshing-spray-for-type-4-curls-8-ou": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26233,7 +26233,7 @@
 },
 "mielle-organics-pomegranate-honey-curl-smoothie": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26250,7 +26250,7 @@
 },
 "mielle-organics-pomegranate-honey-curl-smoothie-packette": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26267,7 +26267,7 @@
 },
 "mielle-organics-pomegranate-honey-leave-in-conditioner-for": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26284,7 +26284,7 @@
 },
 "mielle-organics-pomegranate-honey-moisturizing-and-detangling-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26301,7 +26301,7 @@
 },
 "mielle-organics-pre-shampoo-treatment-with-mongongo-oil": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26318,7 +26318,7 @@
 },
 "mielle-organics-rosemary-mint-strengthening-leave-in-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26335,7 +26335,7 @@
 },
 "mielle-organics-strengthening-hair-masque-rosemary-mint": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26352,7 +26352,7 @@
 },
 "mielle-pomegranate-honey-air-dry-styler-gel": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26369,7 +26369,7 @@
 },
 "mielle-pomegranate-honey-air-dry-styler-lotion": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26386,7 +26386,7 @@
 },
 "mielle-pomegranate-honey-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26403,7 +26403,7 @@
 },
 "mielle-pomegranate-honey-leave-in-conditioner-packette": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26420,7 +26420,7 @@
 },
 "mielle-pomegranate-honey-maximum-hold-gel-styler": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26437,7 +26437,7 @@
 },
 "mielle-pomegranate-honey-twisting-souffle-packette": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26454,7 +26454,7 @@
 },
 "mielle-rice-water-aloe-vera-blend-braid-set-foam": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26471,7 +26471,7 @@
 },
 "mielle-rice-water-clay-masque": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26488,7 +26488,7 @@
 },
 "mielle-rosemary-mint-daily-styling-creme": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26505,7 +26505,7 @@
 },
 "mielle-rosemary-mint-strengthening-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26522,7 +26522,7 @@
 },
 "mielle-rosemary-mint-strengthening-leave-in-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26539,7 +26539,7 @@
 },
 "milk-sulfate-free-moisture-soft-shampoo": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -26556,7 +26556,7 @@
 },
 "mint-almond-oil": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -26573,7 +26573,7 @@
 },
 "miracle-moist-conditioner": {
 "brands": [
-"shop-37"
+"aussie"
 ],
 "cp": "",
 "dept": "products",
@@ -26590,7 +26590,7 @@
 },
 "miracle-moist-shampoo": {
 "brands": [
-"shop-37"
+"aussie"
 ],
 "cp": "",
 "dept": "products",
@@ -26845,7 +26845,7 @@
 },
 "mixed-haircare-curl-defining-lotion": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26862,7 +26862,7 @@
 },
 "mixed-haircare-curly-cream-conditioner": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26879,7 +26879,7 @@
 },
 "mixed-haircare-curly-deep-conditioner": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26896,7 +26896,7 @@
 },
 "mixed-haircare-curly-gel-moisturizer": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26913,7 +26913,7 @@
 },
 "mixed-haircare-frizz-control-paste": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26930,7 +26930,7 @@
 },
 "mixed-haircare-super-detangling-shampoo": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26947,7 +26947,7 @@
 },
 "mixed-haircare-super-detangling-shampoo-1": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -26964,7 +26964,7 @@
 },
 "mixed-haircare-super-detangling-spray": {
 "brands": [
-"shop-57"
+"curly-kids"
 ],
 "cp": "",
 "dept": "products",
@@ -27185,7 +27185,7 @@
 },
 "moisture-intensive-leave-in-conditioner": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -27202,7 +27202,7 @@
 },
 "moisture-rx-hawaiian-ginger-moisturizing-anti-breakage-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27219,7 +27219,7 @@
 },
 "moisture-rx-hawaiian-ginger-moisturizing-leave-in-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27236,7 +27236,7 @@
 },
 "moisture-rx-hawaiian-ginger-moisturizing-overnight-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27253,7 +27253,7 @@
 },
 "moisture-rx-hawaiian-ginger-moisturizing-scalp-treatment": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27270,7 +27270,7 @@
 },
 "moisture-rx-hawaiian-ginger-moisturizing-styling-gel": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27287,7 +27287,7 @@
 },
 "moisturizing-cream-shampoo": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -27304,7 +27304,7 @@
 },
 "moisturizing-hair-lotion": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -27321,7 +27321,7 @@
 },
 "moisturizing-softening-conditioner": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -27338,7 +27338,7 @@
 },
 "moisturizing-softening-shampoo": {
 "brands": [
-"shop-38"
+"aunt-jackies-curls-and-coils"
 ],
 "cp": "",
 "dept": "products",
@@ -27355,7 +27355,7 @@
 },
 "mongongo-oil-style-setting-spray": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27372,7 +27372,7 @@
 },
 "mongongo-oil-thermal-heat-protectant-spray": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -27389,7 +27389,7 @@
 },
 "moroccan-argan-leave-in-conditioner": {
 "brands": [
-"shop-91"
+"remi"
 ],
 "cp": "",
 "dept": "products",
@@ -27638,7 +27638,7 @@
 },
 "murray-s-beeswax": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27655,7 +27655,7 @@
 },
 "murray-s-beeswax-cream": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27672,7 +27672,7 @@
 },
 "murray-s-beeswax-loc-molding-paste": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27689,7 +27689,7 @@
 },
 "murray-s-black-beeswax-3-5oz": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27706,7 +27706,7 @@
 },
 "murray-s-edge-wax-with-caffeine": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27723,7 +27723,7 @@
 },
 "murray-s-edgewax-extreme-hold": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27740,7 +27740,7 @@
 },
 "murray-s-gel-loc-lock": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27757,7 +27757,7 @@
 },
 "murray-s-sray-unlock-quick-release-braid-spray": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27774,7 +27774,7 @@
 },
 "murray-s-super-light-pomade": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27791,7 +27791,7 @@
 },
 "murray-s-xtra-heavy-pomade": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -27808,7 +27808,7 @@
 },
 "mustache-wax-w-comb": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -27942,7 +27942,7 @@
 },
 "nairobi-wrapp-it-shine-foaming-lotion-8-ounce": {
 "brands": [
-"shop-125"
+"nairobi"
 ],
 "cp": "",
 "dept": "products",
@@ -27959,7 +27959,7 @@
 },
 "napping-3n1-shampoo": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -27976,7 +27976,7 @@
 },
 "napping-quick-soft-leave-in-conditioner": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -27993,7 +27993,7 @@
 },
 "nappy-styles-braids-majik-foam-mousse": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -28010,7 +28010,7 @@
 },
 "nappy-styles-braids-strengthening-growth-oil": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -28027,7 +28027,7 @@
 },
 "nappy-styles-braids-therapy-refreshner": {
 "brands": [
-"shop-82"
+"nappy-styles"
 ],
 "cp": "",
 "dept": "products",
@@ -28065,7 +28065,7 @@
 },
 "naturals-almond-avocado-conditioner": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -28082,7 +28082,7 @@
 },
 "naturals-almond-avocado-leave-in-conditioner": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -28099,7 +28099,7 @@
 },
 "naturals-almond-avocado-shampoo": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -28116,7 +28116,7 @@
 },
 "naturals-curl-enhance-mousse": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -28133,7 +28133,7 @@
 },
 "naturals-honey-shea-edge-tamer": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -28167,7 +28167,7 @@
 },
 "nature-almond-avocado-curling-cream": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -28217,7 +28217,7 @@
 },
 "neutralizing-shampoo": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -28348,7 +28348,7 @@
 },
 "no-burn-multi-purpose-antiseptic": {
 "brands": [
-"shop-47"
+"barber-shop-aid"
 ],
 "cp": "",
 "dept": "products",
@@ -28365,7 +28365,7 @@
 },
 "no-drip-activator-moisturizer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -28382,7 +28382,7 @@
 },
 "no-drip-tea-tree-jojoba-hair-scalp-oil": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -28399,7 +28399,7 @@
 },
 "no-lye-conditioning-regular-relaxer": {
 "brands": [
-"shop-98"
+"soft-and-beautiful"
 ],
 "cp": "",
 "dept": "products",
@@ -28419,7 +28419,7 @@
 },
 "no-lye-relaxer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -28439,7 +28439,7 @@
 },
 "no-lye-relaxer-kit": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -28459,7 +28459,7 @@
 },
 "no-lye-relaxer-twin-pack": {
 "brands": [
-"shop-87"
+"precise"
 ],
 "cp": "",
 "dept": "products",
@@ -28479,7 +28479,7 @@
 },
 "no-lye-sensitive-scalp-regular-relaxer": {
 "brands": [
-"shop-98"
+"soft-and-beautiful"
 ],
 "cp": "",
 "dept": "products",
@@ -28499,7 +28499,7 @@
 },
 "no-more-itch-cool-scalp-braid-twist-lock-gel": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -28516,7 +28516,7 @@
 },
 "no-rinse-hair-conditioner": {
 "brands": [
-"shop-130"
+"clean-life"
 ],
 "cp": "",
 "dept": "products",
@@ -28533,7 +28533,7 @@
 },
 "no-rinse-shampoo": {
 "brands": [
-"shop-130"
+"clean-life"
 ],
 "cp": "",
 "dept": "products",
@@ -28550,7 +28550,7 @@
 },
 "oats-honey-soothing-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -28567,7 +28567,7 @@
 },
 "oats-honey-soothing-hair-balm": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -28584,7 +28584,7 @@
 },
 "oats-honey-soothing-leave-in-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -28601,7 +28601,7 @@
 },
 "oats-honey-soothing-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -28618,7 +28618,7 @@
 },
 "oil-moisturizer-lotion": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -28637,7 +28637,7 @@
 },
 "oil-moisturizer-maximum": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -28654,7 +28654,7 @@
 },
 "olive-miracle-2-in-1-shampoo-conditioner": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28671,7 +28671,7 @@
 },
 "olive-miracle-braid-sheen-spray": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28688,7 +28688,7 @@
 },
 "olive-miracle-dream-kid-detangling-pudding": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28705,7 +28705,7 @@
 },
 "olive-miracle-dream-kids-leave-in-conditioner": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28722,7 +28722,7 @@
 },
 "olive-miracle-dream-kids-moisturizing-detangler": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28739,7 +28739,7 @@
 },
 "olive-miracle-extra-shine-longer-lasting-sheen-braid-sheen-spray": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28756,7 +28756,7 @@
 },
 "olive-miracle-growth-sheen-anti-breakage": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28773,7 +28773,7 @@
 },
 "olive-miracle-moisturizer-lotion": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28790,7 +28790,7 @@
 },
 "olive-miracle-relaxer-touch-up-super": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -28810,7 +28810,7 @@
 },
 "olive-oil": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -28827,7 +28827,7 @@
 },
 "olive-oil-hair-dress-cream": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -28844,7 +28844,7 @@
 },
 "olive-oil-sheen": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -28903,7 +28903,7 @@
 },
 "opt-care-salon-collection-relaxer": {
 "brands": [
-"shop-84"
+"optimum"
 ],
 "cp": "",
 "dept": "products",
@@ -28923,7 +28923,7 @@
 },
 "org-carrot-tea-tree-oil-therapy": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -28940,7 +28940,7 @@
 },
 "org-cholesterol-t-tree-oil": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -28957,7 +28957,7 @@
 },
 "org-curl-n-wavy-detangler-cherry-blossom": {
 "brands": [
-"shop-83"
+"on-natural"
 ],
 "cp": "",
 "dept": "products",
@@ -28974,7 +28974,7 @@
 },
 "org-leave-in-liquid-hair-mayonnaise": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -28991,7 +28991,7 @@
 },
 "org-olive-clove-therapy-oil": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -29008,7 +29008,7 @@
 },
 "org-olive-oil-deep-conditioner": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -29025,7 +29025,7 @@
 },
 "org-olive-oil-hair-mayonnaise": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -29042,7 +29042,7 @@
 },
 "org-olive-oil-leave-in-conditioner": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -29059,7 +29059,7 @@
 },
 "org-olive-oil-no-lye-relaxer-super": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -29079,7 +29079,7 @@
 },
 "org-weave-wig-detangler-coco-lime": {
 "brands": [
-"shop-83"
+"on-natural"
 ],
 "cp": "",
 "dept": "products",
@@ -29115,7 +29115,7 @@
 },
 "organics-castor-oil": {
 "brands": [
-"shop-45"
+"blue-magic"
 ],
 "cp": "",
 "dept": "products",
@@ -29153,7 +29153,7 @@
 },
 "ors-classics-herbal-cleanse-hair-and-scalp-dry-shampoo": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29170,7 +29170,7 @@
 },
 "ors-curls-unleashed-curl-defining-creme": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29187,7 +29187,7 @@
 },
 "ors-curls-unleashed-shea-butter-mango-leave-in-conditioner": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29204,7 +29204,7 @@
 },
 "ors-hair-olive-oil-conditioner-leave-in-super-silkening": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29221,7 +29221,7 @@
 },
 "ors-hair-ors-olive-oil-shampoo-super-hydrating-sulfate-free": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29238,7 +29238,7 @@
 },
 "ors-hairepair-hair-fertilizer-with-nettle-leaf-and-horsetail-extract": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29255,7 +29255,7 @@
 },
 "ors-hairestore-hair-mayonnaise-intensive-conditioning-for-damaged-weak-hair": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29272,7 +29272,7 @@
 },
 "ors-olive-oil-24k-golden-glistening-spray": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29289,7 +29289,7 @@
 },
 "ors-olive-oil-built-in-protection-full-application-no-lye-hair-relaxer": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29309,7 +29309,7 @@
 },
 "ors-olive-oil-classics-non-drying-fortifying-creme-hair-dress": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29326,7 +29326,7 @@
 },
 "ors-olive-oil-deep-cleansing-creamy-aloe-shampoo-for-all-hair-types": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29343,7 +29343,7 @@
 },
 "ors-olive-oil-fix-it-liquifix-spritz-gel": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29360,7 +29360,7 @@
 },
 "ors-olive-oil-fix-it-wig-grip-gel-super-hold": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29377,7 +29377,7 @@
 },
 "ors-olive-oil-max-moisture-super-moisturizing-daily-styling-lotion": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29394,7 +29394,7 @@
 },
 "ors-olive-oil-nourishing-exotic-scalp-infused-with-babassu-oil": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29411,7 +29411,7 @@
 },
 "ors-olive-oil-nourishing-exotic-scalp-oil": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29428,7 +29428,7 @@
 },
 "ors-olive-oil-perfect-blend-wax-stick-styler-for-all-hair-types-moisturizes": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29445,7 +29445,7 @@
 },
 "ors-olive-oil-relax-restore-maintain-moisture-hair-balm": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29462,7 +29462,7 @@
 },
 "ors-olive-oil-replenishing-conditioner": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29479,7 +29479,7 @@
 },
 "ors-olive-oil-smooth-easy-edges-gel-with-pequi-oil": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -29570,7 +29570,7 @@
 },
 "oyl-all-natural-hair-oil": {
 "brands": [
-"shop-77"
+"kemi"
 ],
 "cp": "",
 "dept": "products",
@@ -29587,7 +29587,7 @@
 },
 "pantene-gold-series-curl-awakening-spray": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29604,7 +29604,7 @@
 },
 "pantene-gold-series-edge-tamer-2-6-ounce": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29621,7 +29621,7 @@
 },
 "pantene-gold-series-hydrating-butter-creme": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29638,7 +29638,7 @@
 },
 "pantene-gold-series-leave-on-detanling-milk": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29655,7 +29655,7 @@
 },
 "pantene-gold-series-sulfate-free-shampoo-infused-with-argan-oil": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29672,7 +29672,7 @@
 },
 "pantene-pro-v-gold-series-moisture-boost-conditioner": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29689,7 +29689,7 @@
 },
 "pantene-prov-gold-series-boost-moisture-shampoo": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -29811,7 +29811,7 @@
 },
 "pinaud-beard-tattoo-oil": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -29830,7 +29830,7 @@
 },
 "pinaud-head-shave-gel": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -29847,7 +29847,7 @@
 },
 "pinaud-molding-putty": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -29864,7 +29864,7 @@
 },
 "pinaud-shave-soap": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -29881,7 +29881,7 @@
 },
 "pine-tar-super-gro": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -30017,7 +30017,7 @@
 },
 "platinum": {
 "brands": [
-"shop-68"
+"ghost-bond"
 ],
 "cp": "",
 "dept": "products",
@@ -30080,7 +30080,7 @@
 },
 "pomegranate-honey-blend-vitamin-c-under-eye-gel-drops": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -30097,7 +30097,7 @@
 },
 "pomegranate-honey-curl-defining-mousse7-5oz": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -30434,7 +30434,7 @@
 },
 "pressing-oil": {
 "brands": [
-"shop-59"
+"dax"
 ],
 "cp": "",
 "dept": "products",
@@ -30573,7 +30573,7 @@
 },
 "protein-styling-gel-clear-ice-6-oz": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -30592,7 +30592,7 @@
 },
 "protein-styling-gel-regular": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -30609,7 +30609,7 @@
 },
 "protein-styling-gel-regular-32oz": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -30630,7 +30630,7 @@
 },
 "pump-it-up-styling-spritz": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -30649,7 +30649,7 @@
 },
 "pure-honey-conditioner": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30666,7 +30666,7 @@
 },
 "pure-honey-curl-activator": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30683,7 +30683,7 @@
 },
 "pure-honey-curling-foaming-mousse": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30700,7 +30700,7 @@
 },
 "pure-honey-curling-jelly": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30717,7 +30717,7 @@
 },
 "pure-honey-defining-custard": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30734,7 +30734,7 @@
 },
 "pure-honey-detangler": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30751,7 +30751,7 @@
 },
 "pure-honey-hair-mask": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30768,7 +30768,7 @@
 },
 "pure-honey-leave-in-conditioner": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30785,7 +30785,7 @@
 },
 "pure-honey-shampoo": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30802,7 +30802,7 @@
 },
 "pure-honey-twisting-cream": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -30906,7 +30906,7 @@
 },
 "purple-rice-water-color-care-conditioner": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -30923,7 +30923,7 @@
 },
 "purple-rice-water-color-care-primer-styler": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -30940,7 +30940,7 @@
 },
 "purple-rice-water-color-care-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -31011,7 +31011,7 @@
 },
 "queen-helene-olive-oil-hot-oil-treatment": {
 "brands": [
-"shop-90"
+"queen-helene"
 ],
 "cp": "",
 "dept": "products",
@@ -31045,7 +31045,7 @@
 },
 "raw-shea-butter-extra-moisture-detangler": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -31062,7 +31062,7 @@
 },
 "raw-shea-butter-moisture-retention-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -31079,7 +31079,7 @@
 },
 "raw-shea-butter-restorative-conditioner": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -31096,7 +31096,7 @@
 },
 "razac-haircare-hand-and-body-lotion": {
 "brands": [
-"razac"
+"ravac"
 ],
 "cp": "",
 "dept": "products",
@@ -31115,7 +31115,7 @@
 },
 "razac-perfect-for-perms-leave-in-conditioner": {
 "brands": [
-"razac"
+"ravac"
 ],
 "cp": "",
 "dept": "products",
@@ -31132,7 +31132,7 @@
 },
 "red-by-kis-quick-cover-natural-herbal-color-change-shampoo": {
 "brands": [
-"shop-127"
+"kiss-color-and-care"
 ],
 "cp": "",
 "dept": "products",
@@ -31543,7 +31543,7 @@
 },
 "red-palm-oil-cocoa-butter-detangler-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -31625,7 +31625,7 @@
 },
 "refine-me-curl-defining-mousse": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -31642,7 +31642,7 @@
 },
 "relaxer-kit-no-lye": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -31662,7 +31662,7 @@
 },
 "relaxer-no-lye-mega-growth-1-touch": {
 "brands": [
-"shop-89"
+"profectly"
 ],
 "cp": "",
 "dept": "products",
@@ -31682,7 +31682,7 @@
 },
 "relaxer-no-lye-regular": {
 "brands": [
-"shop-31"
+"african-pride"
 ],
 "cp": "",
 "dept": "products",
@@ -31702,7 +31702,7 @@
 },
 "remi-bobos-wig-weave-detangle-spray": {
 "brands": [
-"shop-91"
+"remi"
 ],
 "cp": "",
 "dept": "products",
@@ -31719,7 +31719,7 @@
 },
 "remi-styling-stick-wax-2-47oz": {
 "brands": [
-"shop-91"
+"remi"
 ],
 "cp": "",
 "dept": "products",
@@ -31773,7 +31773,7 @@
 },
 "replenishing-conditioner": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -31809,7 +31809,7 @@
 },
 "revital-ex-conditioner": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -31826,7 +31826,7 @@
 },
 "revitalize-refresh-3-in-1-conditione": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -31843,7 +31843,7 @@
 },
 "rice-water-aloe-deep-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -31860,7 +31860,7 @@
 },
 "rice-water-hydrating-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -31877,7 +31877,7 @@
 },
 "rice-water-moisturizing-milk": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -31894,7 +31894,7 @@
 },
 "rice-water-split-end-therapy": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -31949,7 +31949,7 @@
 },
 "roberts-diamond-protective-shield-kharkoal": {
 "brands": [
-"shop-93"
+"rinju"
 ],
 "cp": "",
 "dept": "products",
@@ -31985,7 +31985,7 @@
 },
 "roll-over-image-to-zoom-in-pantene-gold-series-triple-care-braid-cream-for-cur": {
 "brands": [
-"shop-132"
+"pantene"
 ],
 "cp": "",
 "dept": "products",
@@ -32018,7 +32018,7 @@
 },
 "rose-water-hydrating-hair-mask": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -32035,7 +32035,7 @@
 },
 "rosemary-mint-daily-styling-créme": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32052,7 +32052,7 @@
 },
 "rosemary-mint-light-scalp-hair-strengthening-oil": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32069,7 +32069,7 @@
 },
 "rosemary-mint-scalp-hair-strengthening-oil": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32086,7 +32086,7 @@
 },
 "rosemary-mint-strengthening-edge-gel": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32103,7 +32103,7 @@
 },
 "rosemary-mint-strengthening-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32156,7 +32156,7 @@
 },
 "s-b-leave-in-conditioning-lotion-smoothing": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32173,7 +32173,7 @@
 },
 "s-b-men-s-collection-3in1-shampoo-conditioner-body-wash": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32190,7 +32190,7 @@
 },
 "s-b-men-s-collection-cream-pomade": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32207,7 +32207,7 @@
 },
 "s-b-men-s-collection-molding-wax": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32224,7 +32224,7 @@
 },
 "s-b-natural-coil-calm-detangler": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32241,7 +32241,7 @@
 },
 "s-b-natural-conditioning-co-wash": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32258,7 +32258,7 @@
 },
 "s-b-natural-curl-stretcher-cream-rinse": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32275,7 +32275,7 @@
 },
 "s-b-natural-dry-deny-moisture-seal-gel-oil": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32292,7 +32292,7 @@
 },
 "s-b-natural-leave-in-conditioning-repair-cream": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32309,7 +32309,7 @@
 },
 "s-b-natural-style-stay-frizz-free-finisher": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32326,7 +32326,7 @@
 },
 "s-b-natural-wave-whip-curling-mousse": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32343,7 +32343,7 @@
 },
 "s-b-thermal-shield-heat-protectant": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -32394,7 +32394,7 @@
 },
 "salon-pro-30-sec-lace-wig-bond-conditioning-remover": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32413,7 +32413,7 @@
 },
 "salon-pro-30-sec-moroccan-argan-oil-weave-wonder-wrap": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32430,7 +32430,7 @@
 },
 "salon-pro-30-sec-moroccan-argan-oil-weave-wonder-wrap-dark": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32449,7 +32449,7 @@
 },
 "salon-pro-30-sec-super-hair-bond-glue": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32469,7 +32469,7 @@
 },
 "salon-pro-30-sec-super-hair-bond-remover": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32486,7 +32486,7 @@
 },
 "salon-pro-30-sec-weave-molding-gel": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32503,7 +32503,7 @@
 },
 "salon-pro-30-sec-weft-sealer-dark": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32520,7 +32520,7 @@
 },
 "salon-pro-exclusive-glue-residue-remover-shampoo": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32537,7 +32537,7 @@
 },
 "salon-pro-hair-bonding-glue-1-oz-white": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32554,7 +32554,7 @@
 },
 "salon-pro-hair-food-coconut-oil-with-almond-olive-oil": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32571,7 +32571,7 @@
 },
 "salon-pro-hair-food-olive-oil-formula-with-aloa-vera": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32588,7 +32588,7 @@
 },
 "salon-pro-hair-food-shea-butter": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32605,7 +32605,7 @@
 },
 "salon-pro-hair-food-vitamin-e-formula-with-shea-butter": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32638,7 +32638,7 @@
 },
 "salonpro-salon-pro-hair-food-black-castor-oil": {
 "brands": [
-"shop-133"
+"salon-pro"
 ],
 "cp": "",
 "dept": "products",
@@ -32838,7 +32838,7 @@
 },
 "scalp-refresh-cleansing-scalp-treatment": {
 "brands": [
-"shop-56"
+"creme-of-nature"
 ],
 "cp": "",
 "dept": "products",
@@ -32855,7 +32855,7 @@
 },
 "scalp-skin-anti-itch-tension-oil": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -32872,7 +32872,7 @@
 },
 "scalp-skin-detoxifying-tonic": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -32889,7 +32889,7 @@
 },
 "scalp-skin-vitamin-drops-w-vitamin-e": {
 "brands": [
-"shop-61"
+"design-essentials"
 ],
 "cp": "",
 "dept": "products",
@@ -32922,7 +32922,7 @@
 },
 "sea-moss-anti-shedding-conditioner8-0o": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32939,7 +32939,7 @@
 },
 "sea-moss-anti-shedding-leave-in-conditioner": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -32956,7 +32956,7 @@
 },
 "sea-moss-shampoo": {
 "brands": [
-"shop-119"
+"mielle"
 ],
 "cp": "",
 "dept": "products",
@@ -33117,7 +33117,7 @@
 },
 "setting-lotion": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -33134,7 +33134,7 @@
 },
 "setting-lotion-concentrated": {
 "brands": [
-"shop-79"
+"lottabody"
 ],
 "cp": "",
 "dept": "products",
@@ -33278,7 +33278,7 @@
 },
 "shampoo-and-body-wash": {
 "brands": [
-"shop-81"
+"mane-n-tail"
 ],
 "cp": "",
 "dept": "products",
@@ -33295,7 +33295,7 @@
 },
 "shave-cream": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -33355,7 +33355,7 @@
 },
 "shea-butter-hair-dressing-pomade": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -33372,7 +33372,7 @@
 },
 "shea-butter-leave-in-conditioning-mist-hydrating": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -33389,7 +33389,7 @@
 },
 "shea-butter-oil-moisturizer": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -33406,7 +33406,7 @@
 },
 "shea-butter-oil-sheen-spray": {
 "brands": [
-"shop-48"
+"cantu"
 ],
 "cp": "",
 "dept": "products",
@@ -33423,7 +33423,7 @@
 },
 "shea-moisture-100-virgin-coconut-oil-rehydration-treatment-masque": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33440,7 +33440,7 @@
 },
 "shea-moisture-100-virgin-oil-butter-soap-coconut-8-oz": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33457,7 +33457,7 @@
 },
 "shea-moisture-african-black-soap-with-shea-butter-8-oz": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33474,7 +33474,7 @@
 },
 "shea-moisture-beard-wash": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33491,7 +33491,7 @@
 },
 "shea-moisture-coconut-hibiscus-frizz-free-curl-mousse": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33508,7 +33508,7 @@
 },
 "shea-moisture-coconut-hibiscus-kids-2-in-1-curl-shine-shampoo-conditioner": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33525,7 +33525,7 @@
 },
 "shea-moisture-coconut-hibiscus-shea-butter-soap-with-songyi-mushroom": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33542,7 +33542,7 @@
 },
 "shea-moisture-coconut-oil-and-hibiscus-illuminating-body-lotion": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33559,7 +33559,7 @@
 },
 "shea-moisture-full-beard-detangler": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33576,7 +33576,7 @@
 },
 "shea-moisture-jamaican-black-castor-oil-strengthen-restore-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33593,7 +33593,7 @@
 },
 "shea-moisture-kids-extra-nourishing-conditioner-mango-carrot": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33610,7 +33610,7 @@
 },
 "shea-moisture-kids-hair-extra-moisturizing-detangler": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33627,7 +33627,7 @@
 },
 "shea-moisture-mango-carrot-kids-extra-nourishing-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33644,7 +33644,7 @@
 },
 "shea-moisture-manuka-honey-mafura-oil-intensive-hydration-hair-masque": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33661,7 +33661,7 @@
 },
 "shea-moisture-men-s-maracuja-oil-and-shea-butter-beard-conditioning-oil": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33678,7 +33678,7 @@
 },
 "shea-moisture-red-palm-oil-cocoa-butter-hi-slip-detangling-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33695,7 +33695,7 @@
 },
 "shea-moisture-soap-8-ounce-bar-olive-green-tea-shea-butter-235ml": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33712,7 +33712,7 @@
 },
 "shea-moisture-wig-weave-flyaway-wrap-mousse": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33729,7 +33729,7 @@
 },
 "sheamoisture-kids-conditioning-braiding-jam-hair-gel-coconut-and-hibiscus": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33746,7 +33746,7 @@
 },
 "sheamoisture-men-s-beard-balm-with-maracuja-oil-and-shea-butter": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33763,7 +33763,7 @@
 },
 "sheamoisture-raw-shea-butter-hydrating-body-lotion-for-dry-skin": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33780,7 +33780,7 @@
 },
 "sheamoisture-strengthen-restore-oil-serum-jamaican-black-castor-oil": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33797,7 +33797,7 @@
 },
 "sheamoisture-wig-wave-moisturizing-shine-enhancing-bond-release-hair-spray": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33814,7 +33814,7 @@
 },
 "sheamoisture-wig-weave-clarifying-nourishing-daily-shampoo": {
 "brands": [
-"shop-95"
+"shea-moisture"
 ],
 "cp": "",
 "dept": "products",
@@ -33846,7 +33846,7 @@
 },
 "shimmer-lights-leave-in-styling-treatment-5-1-oz": {
 "brands": [
-"shop-123"
+"clairol"
 ],
 "cp": "",
 "dept": "products",
@@ -33863,7 +33863,7 @@
 },
 "shine-n-jam-conditioning-gel-supreme-hold": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -33882,7 +33882,7 @@
 },
 "shine-n-jam-extra-hold": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -33901,7 +33901,7 @@
 },
 "shine-n-jam-magic-fingers": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -33920,7 +33920,7 @@
 },
 "shine-n-jam-magic-fingers-setting-mousse-for-braiders": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -33937,7 +33937,7 @@
 },
 "shine-n-jam-regular": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -33956,7 +33956,7 @@
 },
 "shine-n-jam-silk-edges-olive-oil": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -33975,7 +33975,7 @@
 },
 "shining-conditioning-gel-extra": {
 "brands": [
-"shop-78"
+"lets-jam"
 ],
 "cp": "",
 "dept": "products",
@@ -33994,7 +33994,7 @@
 },
 "shining-conditioning-gel-reg": {
 "brands": [
-"shop-78"
+"lets-jam"
 ],
 "cp": "",
 "dept": "products",
@@ -34011,7 +34011,7 @@
 },
 "short-look-texturizer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -34028,7 +34028,7 @@
 },
 "shortlooks-colorlaxer-3-n-1": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -34063,7 +34063,7 @@
 },
 "silicon-mix-fortifying-shampoo": {
 "brands": [
-"shop-96"
+"silicon-mix"
 ],
 "cp": "",
 "dept": "products",
@@ -34080,7 +34080,7 @@
 },
 "silicon-mix-fortifyinghair-treatment": {
 "brands": [
-"shop-96"
+"silicon-mix"
 ],
 "cp": "",
 "dept": "products",
@@ -34097,7 +34097,7 @@
 },
 "silicon-mix-hair-treatment": {
 "brands": [
-"shop-96"
+"silicon-mix"
 ],
 "cp": "",
 "dept": "products",
@@ -34114,7 +34114,7 @@
 },
 "silicon-mix-leave-in-conditioner": {
 "brands": [
-"shop-96"
+"silicon-mix"
 ],
 "cp": "",
 "dept": "products",
@@ -34131,7 +34131,7 @@
 },
 "silicon-mix-shampoo": {
 "brands": [
-"shop-96"
+"silicon-mix"
 ],
 "cp": "",
 "dept": "products",
@@ -34163,7 +34163,7 @@
 },
 "silk-edges-shea": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -34180,7 +34180,7 @@
 },
 "silk-therapy": {
 "brands": [
-"shop-43"
+"biosilk"
 ],
 "cp": "",
 "dept": "products",
@@ -34320,7 +34320,7 @@
 },
 "skin-tight-roll-on-regular": {
 "brands": [
-"b-c"
+"b-and-c"
 ],
 "cp": "",
 "dept": "products",
@@ -34455,7 +34455,7 @@
 },
 "smooth-n-hold-pudding": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -34472,7 +34472,7 @@
 },
 "smooth-sheen-soft-silky": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -34489,7 +34489,7 @@
 },
 "smooth-touch-relaxer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -34509,7 +34509,7 @@
 },
 "soft-beautiful-botanicals-texturizer-coarse": {
 "brands": [
-"shop-98"
+"soft-and-beautiful"
 ],
 "cp": "",
 "dept": "products",
@@ -34529,7 +34529,7 @@
 },
 "soft-beautiful-botanicals-ultra-nourishing-lite-creme-moisturizer": {
 "brands": [
-"shop-98"
+"soft-and-beautiful"
 ],
 "cp": "",
 "dept": "products",
@@ -34546,7 +34546,7 @@
 },
 "soft-beautiful-botanicals-ultra-nourishing-sculpting-foam-8-5oz": {
 "brands": [
-"shop-98"
+"soft-and-beautiful"
 ],
 "cp": "",
 "dept": "products",
@@ -34563,7 +34563,7 @@
 },
 "soft-precious-baby-shampoo-bath": {
 "brands": [
-"soft-precious"
+"soft-and-precious"
 ],
 "cp": "",
 "dept": "products",
@@ -34580,7 +34580,7 @@
 },
 "soft-precious-liquid-baby-powder": {
 "brands": [
-"soft-precious"
+"soft-and-precious"
 ],
 "cp": "",
 "dept": "products",
@@ -34597,7 +34597,7 @@
 },
 "soft-precious-nursery-jelly": {
 "brands": [
-"soft-precious"
+"soft-and-precious"
 ],
 "cp": "",
 "dept": "products",
@@ -34614,7 +34614,7 @@
 },
 "softee-argan-oil-hair-scalp-conditioner-3-oz": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -34633,7 +34633,7 @@
 },
 "softee-bergamot-green-dry": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -34652,7 +34652,7 @@
 },
 "softee-castor-oil-hair-scalp-conditioner-5-ounce": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -34671,7 +34671,7 @@
 },
 "softee-coconut-oil-hair-scalp-conditioner-5oz": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -34690,7 +34690,7 @@
 },
 "softee-hair-and-scalp-conditioner-olive-oil": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -34707,7 +34707,7 @@
 },
 "softee-hair-food-with-vitamin-e-5-oz": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -34726,7 +34726,7 @@
 },
 "softee-vitamin-e-hair-scalp-conditioner-5-oz": {
 "brands": [
-"shop-99"
+"softee"
 ],
 "cp": "",
 "dept": "products",
@@ -35087,7 +35087,7 @@
 },
 "star-care-lightening-activator-for-all-stages-0-5oz": {
 "brands": [
-"shop-97"
+"smart-care-natural-products"
 ],
 "cp": "",
 "dept": "products",
@@ -35240,7 +35240,7 @@
 },
 "stephan-s-stay-smooth-conditioning-shave-cream": {
 "brands": [
-"stephan-s"
+"stephans"
 ],
 "cp": "",
 "dept": "products",
@@ -35257,7 +35257,7 @@
 },
 "stimulating-growth-oil": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -35274,7 +35274,7 @@
 },
 "stimulating-moisturizing-gro-oil": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -35370,7 +35370,7 @@
 },
 "strengthening-shampoo": {
 "brands": [
-"shop-118"
+"as-i-am"
 ],
 "cp": "",
 "dept": "products",
@@ -35616,7 +35616,7 @@
 },
 "styling-gel": {
 "brands": [
-"shop-52"
+"clubman"
 ],
 "cp": "",
 "dept": "products",
@@ -35633,7 +35633,7 @@
 },
 "styling-gel-argan-oil": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -35652,7 +35652,7 @@
 },
 "styling-gel-black-super-protein": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -35669,7 +35669,7 @@
 },
 "styling-gel-gold-gold": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -35686,7 +35686,7 @@
 },
 "styling-gel-green-olive-oil": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -35707,7 +35707,7 @@
 },
 "styling-gel-green-super-olive-10x-moisture": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -35724,7 +35724,7 @@
 },
 "styling-gel-yellow-x-firm": {
 "brands": [
-"shop-66"
+"eco-style"
 ],
 "cp": "",
 "dept": "products",
@@ -35873,7 +35873,7 @@
 },
 "sulfur-8-conditioner-regular-4-ounce": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -35892,7 +35892,7 @@
 },
 "sulfur-8-dandruff-treatment-for-braids-12-oz-spray": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -35911,7 +35911,7 @@
 },
 "sulfur-8-fresh-medicated-anti-dandruff-hair-scalp-conditioner-4-oz": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -35930,7 +35930,7 @@
 },
 "sulfur-8-fresh-oil-sheen-spray": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -35947,7 +35947,7 @@
 },
 "sulfur-8-kids-conditioning-shampoo": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -35964,7 +35964,7 @@
 },
 "sulfur-8-medicated-anti-dandruff-oil-moisturizing-hair-lotion-8-oz": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -35983,7 +35983,7 @@
 },
 "sulfur-8-medicated-light-formula-conditioner-4-ounce": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36002,7 +36002,7 @@
 },
 "sulfur-8-scalp-their-medicated-sulfur-spray-12-oz": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36021,7 +36021,7 @@
 },
 "sulfur-8-scalp-therapy-oil-serum": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36038,7 +36038,7 @@
 },
 "sulfur-8-scalp-therapy-soothing-treatment": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36055,7 +36055,7 @@
 },
 "sulfur8-deep-cleaning-shampoo-for-dandruff-7-5-oz": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36074,7 +36074,7 @@
 },
 "sulfur8-fresh-medicated-oil-moisturizing-creme": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36091,7 +36091,7 @@
 },
 "sulfur8-kid-s-detanging-spray-12-oz": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36110,7 +36110,7 @@
 },
 "sulfur8-kid-s-medicated-anti-dandruff-hair-and-scalp-conditioner-4-ounce": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36129,7 +36129,7 @@
 },
 "sulfur8-kids-medicated-anti-dandruff-shampoo-7-5-ounce": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36148,7 +36148,7 @@
 },
 "sulfur8-loc-twist-and-braid-butter-4-ounce": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36167,7 +36167,7 @@
 },
 "sulfur8-loc-twist-and-braid-gel-6-ounce": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -36186,7 +36186,7 @@
 },
 "summit-liv-cream-hairdress-8oz": {
 "brands": [
-"shop-102"
+"summit"
 ],
 "cp": "",
 "dept": "products",
@@ -36203,7 +36203,7 @@
 },
 "summit-liv-crème-hairdressing-and-conditioner-15-oz": {
 "brands": [
-"shop-102"
+"summit"
 ],
 "cp": "",
 "dept": "products",
@@ -36220,7 +36220,7 @@
 },
 "summit-liv-crème-hairdressing-and-conditioner-3-75-oz": {
 "brands": [
-"shop-102"
+"summit"
 ],
 "cp": "",
 "dept": "products",
@@ -36237,7 +36237,7 @@
 },
 "super-gro": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -36254,7 +36254,7 @@
 },
 "super-gro-conditioner-argan-coconut": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -36271,7 +36271,7 @@
 },
 "super-gro-max": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -36322,7 +36322,7 @@
 },
 "super-star-stabilized-cream-peroxide-developer-20v-hc-50203": {
 "brands": [
-"shop-103"
+"superstar"
 ],
 "cp": "",
 "dept": "products",
@@ -36339,7 +36339,7 @@
 },
 "super-star-stabilized-cream-peroxide-developer-40v-hc-50401": {
 "brands": [
-"shop-103"
+"superstar"
 ],
 "cp": "",
 "dept": "products",
@@ -36356,7 +36356,7 @@
 },
 "super-star-stabilized-cream-peroxide-developer-50v-hc-50503": {
 "brands": [
-"shop-103"
+"superstar"
 ],
 "cp": "",
 "dept": "products",
@@ -36388,7 +36388,7 @@
 },
 "superior-hair-dressing-pomade": {
 "brands": [
-"shop-128"
+"murrays"
 ],
 "cp": "",
 "dept": "products",
@@ -36438,7 +36438,7 @@
 },
 "supreme": {
 "brands": [
-"shop-68"
+"ghost-bond"
 ],
 "cp": "",
 "dept": "products",
@@ -36455,7 +36455,7 @@
 },
 "supreme-foam-wrap-mousse": {
 "brands": [
-"shop-36"
+"ampro"
 ],
 "cp": "",
 "dept": "products",
@@ -36472,7 +36472,7 @@
 },
 "swan-70-isopropyl-alcohol": {
 "brands": [
-"shop-104"
+"swan"
 ],
 "cp": "",
 "dept": "products",
@@ -36489,7 +36489,7 @@
 },
 "swan-70-isopropyl-alcohol-wintergreen-first-aid-antiseptic": {
 "brands": [
-"shop-104"
+"swan"
 ],
 "cp": "",
 "dept": "products",
@@ -36506,7 +36506,7 @@
 },
 "swan-99-isopropyl-alcohol-liquid": {
 "brands": [
-"shop-104"
+"swan"
 ],
 "cp": "",
 "dept": "products",
@@ -36540,7 +36540,7 @@
 },
 "sérum-eclaircissant-original": {
 "brands": [
-"fair-white"
+"fair-and-white"
 ],
 "cp": "",
 "dept": "products",
@@ -36557,7 +36557,7 @@
 },
 "t-n-dickinson-s-witch-hazel-face-body-astringent": {
 "brands": [
-"t-n-dickinson-s"
+"t-n-dickinsons"
 ],
 "cp": "",
 "dept": "products",
@@ -36638,7 +36638,7 @@
 },
 "tachibelle-100-pieces-wooden-wax-sticks": {
 "brands": [
-"shop"
+"gigi"
 ],
 "cp": "",
 "dept": "products",
@@ -36740,7 +36740,7 @@
 },
 "taha-100-natural-african-black-soap-w-lemon-oil": {
 "brands": [
-"by-nature"
+"by-natures"
 ],
 "cp": "",
 "dept": "products",
@@ -36810,7 +36810,7 @@
 },
 "taliah-waajid-curls-waves-and-naturals-clean-n-curly-hydrating-shampoo": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36827,7 +36827,7 @@
 },
 "taliah-waajid-curls-waves-natural-curl-sealer": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36844,7 +36844,7 @@
 },
 "taliah-waajid-curls-waves-naturals-the-great-detangler": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36861,7 +36861,7 @@
 },
 "taliah-waajid-curly-curl-cream": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36878,7 +36878,7 @@
 },
 "taliah-waajid-curly-curl-gello-lite-formula": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36895,7 +36895,7 @@
 },
 "taliah-waajid-for-children-comb-out": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36912,7 +36912,7 @@
 },
 "taliah-waajid-for-children-leave-in-conditioner": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36929,7 +36929,7 @@
 },
 "taliah-waajid-for-children-soft-curly": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36946,7 +36946,7 @@
 },
 "taliah-waajid-gro-hair-gro-growth-oil-with-bamboo-sweet-almond": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36963,7 +36963,7 @@
 },
 "taliah-waajin-berry-clean-3-in-1-shampoo": {
 "brands": [
-"shop-135"
+"taliah-waajid"
 ],
 "cp": "",
 "dept": "products",
@@ -36980,7 +36980,7 @@
 },
 "tea-tree-oil": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -36997,7 +36997,7 @@
 },
 "temple-nape-gro-balm": {
 "brands": [
-"shop-63"
+"dr-miracles"
 ],
 "cp": "",
 "dept": "products",
@@ -37014,7 +37014,7 @@
 },
 "tender-head-detangling-treatment": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -37031,7 +37031,7 @@
 },
 "texture-softener-kit": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -37048,7 +37048,7 @@
 },
 "texturizer": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -37068,7 +37068,7 @@
 },
 "texturizer-styling-gel-value": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -37085,7 +37085,7 @@
 },
 "texturizer-styling-spray": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -37102,7 +37102,7 @@
 },
 "tgin-curl-bomb-moisturizing-styling-gel": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37119,7 +37119,7 @@
 },
 "tgin-green-tea-super-moist-leave-in-conditioner": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37136,7 +37136,7 @@
 },
 "tgin-miracle-repairx-anti-breakage-serum-daily-moisturizer-for-natural-hair-dr": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37153,7 +37153,7 @@
 },
 "tgin-miracle-repairx-deep-hydrating-hair-mask-for-damaged-hair-dry-hair-curl": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37170,7 +37170,7 @@
 },
 "tgin-miracle-repairx-protective-leave-in-conditioner-for-natural-hair-dry-hair-1": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37187,7 +37187,7 @@
 },
 "tgin-miracle-repairx-strengthening-conditioner": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37204,7 +37204,7 @@
 },
 "tgin-miracle-repairx-strengthening-shampoo-for-damaged-hair-with-black-castor-oi": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37221,7 +37221,7 @@
 },
 "tgin-moisture-rich-sulfate-free-shampoo-for-natural-hair-dry-hair-curly-hair": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37238,7 +37238,7 @@
 },
 "tgin-olive-oil-soap-african-black-soap-bar-4-oz": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37255,7 +37255,7 @@
 },
 "tgin-quench-3-in-1-co-wash-conditioner-and-detangler-for-dry-hair-curly-hair": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37272,7 +37272,7 @@
 },
 "tgin-rose-water-curl-refresher-for-curls-natural-hair-braids-protective-st": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37289,7 +37289,7 @@
 },
 "tgin-rose-water-defining-mousse-for-natural-hair-curls-waves-low-porosity": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37306,7 +37306,7 @@
 },
 "tgin-rose-water-frizz-free-hydrating-conditioner": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37323,7 +37323,7 @@
 },
 "tgin-rose-water-smoothing-leave-in-conditioner": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37340,7 +37340,7 @@
 },
 "tgin-rose-water-sulfate-free-hydrating-shampoo": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37357,7 +37357,7 @@
 },
 "tgin-smooth-hold-edge-control-infused-with-nettle-leaf-castor-oil-for-natura": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37374,7 +37374,7 @@
 },
 "tgin-sweet-honey-hair-milk-and-moisturizer-for-natural-hair-dry-hair-curly-h": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37391,7 +37391,7 @@
 },
 "tgin-triple-moisture-replenishing-conditioner-for-natural-hair-dry-hair-curl": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37408,7 +37408,7 @@
 },
 "tgin-twist-and-define-cream-for-natural-hair-dry-hair-curly-hair-12-oz": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37425,7 +37425,7 @@
 },
 "thank-god-it-s-natural-tgin-daily-moisturizer-for-natural-hair-dry-hair-curl": {
 "brands": [
-"shop-105"
+"tgin"
 ],
 "cp": "",
 "dept": "products",
@@ -37442,7 +37442,7 @@
 },
 "the-alpha": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -37650,7 +37650,7 @@
 },
 "the-mane-choice-easy-on-the-curls-detangling-hydration-conditioner-8-oz": {
 "brands": [
-"shop-120"
+"mane-choice"
 ],
 "cp": "",
 "dept": "products",
@@ -37684,7 +37684,7 @@
 },
 "thickening-growth-oil-mega-thick": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -37701,7 +37701,7 @@
 },
 "thickening-shampoo-triple-strength": {
 "brands": [
-"shop-39"
+"baby-dont-be-bald"
 ],
 "cp": "",
 "dept": "products",
@@ -37718,7 +37718,7 @@
 },
 "tingle-shampoo": {
 "brands": [
-"shop-74"
+"jamaican-mango-and-lime"
 ],
 "cp": "",
 "dept": "products",
@@ -37820,7 +37820,7 @@
 },
 "toppik-hair-building-fibers": {
 "brands": [
-"shop-106"
+"toppik"
 ],
 "cp": "",
 "dept": "products",
@@ -37839,7 +37839,7 @@
 },
 "toppik-hair-perfecting-toolkit": {
 "brands": [
-"shop-106"
+"toppik"
 ],
 "cp": "",
 "dept": "products",
@@ -37856,7 +37856,7 @@
 },
 "total-hair-care-leave-in-conditioner": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -37873,7 +37873,7 @@
 },
 "total-hair-care-mega-thick-conditioner": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -37890,7 +37890,7 @@
 },
 "total-hair-care-mega-thick-shampoo": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -37907,7 +37907,7 @@
 },
 "total-hair-care-moisturizing-shampoo": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -37924,7 +37924,7 @@
 },
 "total-hair-care-tingling-shampoo": {
 "brands": [
-"shop-62"
+"doo-gro"
 ],
 "cp": "",
 "dept": "products",
@@ -37957,7 +37957,7 @@
 },
 "tropical-roots-locking-gel": {
 "brands": [
-"shop-41"
+"bb-bronner-brothers"
 ],
 "cp": "",
 "dept": "products",
@@ -38035,7 +38035,7 @@
 },
 "twistedsista-2-in-1-conditioner": {
 "brands": [
-"shop-134"
+"twistedsista"
 ],
 "cp": "",
 "dept": "products",
@@ -38084,7 +38084,7 @@
 },
 "ulfur8-medicated-with-salicylic-acid": {
 "brands": [
-"shop-101"
+"sulfur8"
 ],
 "cp": "",
 "dept": "products",
@@ -38101,7 +38101,7 @@
 },
 "ultimate-detangling-conditioner": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -38118,7 +38118,7 @@
 },
 "ultimate-detangling-shampoo": {
 "brands": [
-"shop-76"
+"just-for-me"
 ],
 "cp": "",
 "dept": "products",
@@ -38135,7 +38135,7 @@
 },
 "ultimate-org-olive-oil-body-whip-cream": {
 "brands": [
-"shop-27"
+"africas-best"
 ],
 "cp": "",
 "dept": "products",
@@ -38152,7 +38152,7 @@
 },
 "ultra-sheen-conditioner-hair-dress-for-extra-dry-hair": {
 "brands": [
-"shop-108"
+"ultra-sheen"
 ],
 "cp": "",
 "dept": "products",
@@ -38169,7 +38169,7 @@
 },
 "ultra-sheen-supreme-conditioning-creme-no-lye-relaxer-kit-super": {
 "brands": [
-"shop-108"
+"ultra-sheen"
 ],
 "cp": "",
 "dept": "products",
@@ -38477,7 +38477,7 @@
 },
 "via-natural-ultra-care-moisturizing-coconut-oil-for-hair-scalp-body-treatment": {
 "brands": [
-"shop-109"
+"via-natural"
 ],
 "cp": "",
 "dept": "products",
@@ -38796,7 +38796,7 @@
 },
 "wave-builder-night-form-pomade-advanced-formula": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38813,7 +38813,7 @@
 },
 "wave-control-pomade": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -38830,7 +38830,7 @@
 },
 "wave-jel-and-activator": {
 "brands": [
-"luster-s"
+"lusters"
 ],
 "cp": "",
 "dept": "products",
@@ -38865,7 +38865,7 @@
 },
 "wavebuilder-advanced-formula-high-def-pomade": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38882,7 +38882,7 @@
 },
 "wavebuilder-advanced-formula-super-wax-pomade-3-5-oz": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38899,7 +38899,7 @@
 },
 "wavebuilder-brush-in-waves-daily-training-lotion": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38916,7 +38916,7 @@
 },
 "wavebuilder-cocoa-shea-wave-butter": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38933,7 +38933,7 @@
 },
 "wavebuilder-deep-wave-forming-pomade-original-formula-builds-creates-holds": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38950,7 +38950,7 @@
 },
 "wavebuilder-deep-wave-purple-haze-ultra-hold-pomade": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38967,7 +38967,7 @@
 },
 "wavebuilder-liquid-pomade-super-ripple-developer": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -38984,7 +38984,7 @@
 },
 "wavebuilder-moisturizing-revitalizer-brushing-hair-oil": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39001,7 +39001,7 @@
 },
 "wavebuilder-oil-jel-pomade-medium-hold": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39018,7 +39018,7 @@
 },
 "wavebuilder-sof-waves-moisturizing-building-lotion-conditions-softens-hair-t": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39035,7 +39035,7 @@
 },
 "wavebuilder-spin-n-classic-original-formula-wave-cream": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39052,7 +39052,7 @@
 },
 "wavebuilder-spin-n-waves-wave-cream-non-greasy-adds-superior-shine-on-hair-8": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39069,7 +39069,7 @@
 },
 "wavebuilder-texturizer-kit": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39086,7 +39086,7 @@
 },
 "wavebuilder-wash-in-waves-wave-saving-shampoo": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39103,7 +39103,7 @@
 },
 "wavebuilder-wave-puddin-wave-holding-conditioner": {
 "brands": [
-"shop-110"
+"wave-builder"
 ],
 "cp": "",
 "dept": "products",
@@ -39159,7 +39159,7 @@
 },
 "wet-line-xtreme-professional-mexican-hair-styling-gel-clear-cap": {
 "brands": [
-"shop-33"
+"wetline-xtreme"
 ],
 "cp": "",
 "dept": "products",
@@ -39176,7 +39176,7 @@
 },
 "wet-line-xtreme-professional-styling-gel-extra-hold-blue": {
 "brands": [
-"shop-33"
+"wetline-xtreme"
 ],
 "cp": "",
 "dept": "products",
@@ -39195,7 +39195,7 @@
 },
 "wet-n-wavy-curl-foam-mousse-8-ounce": {
 "brands": [
-"shop-113"
+"wet-n-wavy"
 ],
 "cp": "",
 "dept": "products",
@@ -39212,7 +39212,7 @@
 },
 "wet-n-wavy-curl-moisture-shampoo-10-ounce": {
 "brands": [
-"shop-113"
+"wet-n-wavy"
 ],
 "cp": "",
 "dept": "products",
@@ -39229,7 +39229,7 @@
 },
 "wet-n-wavy-de-hydrated-curl-moisture-10-oz": {
 "brands": [
-"shop-113"
+"wet-n-wavy"
 ],
 "cp": "",
 "dept": "products",
@@ -39246,7 +39246,7 @@
 },
 "wet-n-wavy-frizz-free-detangling-spray": {
 "brands": [
-"shop-113"
+"wet-n-wavy"
 ],
 "cp": "",
 "dept": "products",
@@ -39263,7 +39263,7 @@
 },
 "wet-n-wavy-wet-n-wavy-curl-moisture-conditioner-10-1-oz": {
 "brands": [
-"shop-113"
+"wet-n-wavy"
 ],
 "cp": "",
 "dept": "products",
@@ -39280,7 +39280,7 @@
 },
 "wetline-xtreme-clear-8-8oz": {
 "brands": [
-"shop-33"
+"wetline-xtreme"
 ],
 "cp": "",
 "dept": "products",
@@ -39316,7 +39316,7 @@
 },
 "wholesale-ors-olive-oil-original-nourishing-sheen-spray": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
@@ -39368,7 +39368,7 @@
 },
 "wig-lusterizer-conditioner": {
 "brands": [
-"shop-60"
+"demert"
 ],
 "cp": "",
 "dept": "products",
@@ -39385,7 +39385,7 @@
 },
 "wig-net-spray": {
 "brands": [
-"shop-60"
+"demert"
 ],
 "cp": "",
 "dept": "products",
@@ -39419,7 +39419,7 @@
 },
 "wig-shampoo": {
 "brands": [
-"shop-60"
+"demert"
 ],
 "cp": "",
 "dept": "products",
@@ -39436,7 +39436,7 @@
 },
 "wig-weave-dry-shampoo": {
 "brands": [
-"shop-60"
+"demert"
 ],
 "cp": "",
 "dept": "products",
@@ -39591,7 +39591,7 @@
 },
 "wild-growth-hair-oil-4oz-118-291ml-by-wild-growth": {
 "brands": [
-"shop-112"
+"wild-growth"
 ],
 "cp": "",
 "dept": "products",
@@ -39608,7 +39608,7 @@
 },
 "wild-growth-light-oil-moisturizer-1": {
 "brands": [
-"shop-112"
+"wild-growth"
 ],
 "cp": "",
 "dept": "products",
@@ -39766,7 +39766,7 @@
 },
 "wrap-set-lotion-firm-hold": {
 "brands": [
-"shop-30"
+"african-essence"
 ],
 "cp": "",
 "dept": "products",
@@ -39783,7 +39783,7 @@
 },
 "wrap-set-mousse": {
 "brands": [
-"shop-85"
+"ors"
 ],
 "cp": "",
 "dept": "products",
