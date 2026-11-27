@@ -9,9 +9,6 @@
 
   document.documentElement.classList.remove("no-js");
 
-  /* ---------- Marquees: duplicate content for a seamless loop ---------- */
-  $$("[data-marquee]").forEach((t) => { t.innerHTML += t.innerHTML; });
-
   /* ---------- Sticky nav + mobile menu ---------- */
   const nav = $("[data-nav]");
   const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 8);
@@ -26,36 +23,109 @@
     if (e.target.closest("a")) { toggle.setAttribute("aria-expanded", "false"); links.classList.remove("is-open"); }
   });
 
-  /* ---------- Hours & live open/closed (store is on Eastern time) ---------- */
-  // [open, close] in minutes after midnight; index 0 = Sunday
+  /* ---------- Hours, holidays & live open/closed (store is on Eastern time) ---------- */
+  // Regular [open, close] in minutes after midnight; index 0 = Sunday
   const HOURS = [[660, 1080], [570, 1200], [570, 1200], [570, 1200], [570, 1200], [570, 1200], [570, 1200]];
   const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const HOL = Object.assign({ recurring: [], oneOff: [] }, window.CBS_HOLIDAYS);
+  const pad = (n) => String(n).padStart(2, "0");
+  const toMin = (t) => { const [h, m = "0"] = String(t).split(":"); return +h * 60 + +m; };
   const fmt = (m) => {
     const h = Math.floor(m / 60), mm = m % 60, ap = h >= 12 ? "PM" : "AM", h12 = ((h + 11) % 12) + 1;
-    return mm ? `${h12}:${String(mm).padStart(2, "0")} ${ap}` : `${h12} ${ap}`;
+    return mm ? `${h12}:${pad(mm)} ${ap}` : `${h12} ${ap}`;
   };
-  function storeNow() {
-    const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Indiana/Indianapolis", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date());
-    const get = (t) => parts.find((p) => p.type === t).value;
-    const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday"));
-    return { day, mins: (+get("hour") % 24) * 60 + +get("minute") };
+  // Calendar dates are UTC-midnight Dates holding the store's local year-month-day
+  const addDays = (dt, n) => new Date(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth(), dt.getUTCDate() + n));
+  const shortDate = (dt) => dt.toLocaleDateString("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
+  function nthDow(y, m, n, dow) { // n = 1..5, or -1 for the last one
+    if (n > 0) { const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(); return 1 + ((dow - first + 7) % 7) + (n - 1) * 7; }
+    const dim = new Date(Date.UTC(y, m, 0)).getUTCDate(), last = new Date(Date.UTC(y, m - 1, dim)).getUTCDay();
+    return dim - ((last - dow + 7) % 7);
   }
+  function easter(y) { // Anonymous Gregorian algorithm → [month, day]
+    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25),
+      g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4,
+      l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    return [Math.floor((h + l - 7 * m + 114) / 31), ((h + l - 7 * m + 114) % 31) + 1];
+  }
+  function resolve(rule, y) {
+    if (/^\d\d-\d\d$/.test(rule)) return rule.split("-").map(Number);
+    if (rule === "thanksgiving") return [11, nthDow(y, 11, 4, 4)];
+    if (rule === "easter") return easter(y);
+    const n = /^nth:(-?\d):(\d):(\d{1,2})$/.exec(rule);
+    return n ? [+n[3], nthDow(y, +n[3], +n[1], +n[2])] : null;
+  }
+  function holidayOn(dt) {
+    const y = dt.getUTCFullYear(), m = dt.getUTCMonth() + 1, d = dt.getUTCDate(), key = `${y}-${pad(m)}-${pad(d)}`;
+    return HOL.oneOff.find((h) => h.date === key) ||
+      HOL.recurring.find((h) => { const r = resolve(h.date, y); return r && r[0] === m && r[1] === d; }) || null;
+  }
+  function hoursOn(dt) {
+    const h = holidayOn(dt);
+    if (h) return h.closed ? { closed: true, holiday: h } : { o: toMin(h.open), c: toMin(h.close), holiday: h };
+    const [o, c] = HOURS[dt.getUTCDay()];
+    return { o, c, holiday: null };
+  }
+  function storeNow() {
+    const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Indiana/Indianapolis", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(window.CBS_NOW || new Date());
+    const get = (t) => +parts.find((p) => p.type === t).value;
+    return { date: new Date(Date.UTC(get("year"), get("month") - 1, get("day"))), mins: (get("hour") % 24) * 60 + get("minute") };
+  }
+  function upcomingHolidays(from, days) {
+    const out = [];
+    for (let i = 0; i <= days; i++) { const dt = addDays(from, i), h = hoursOn(dt); if (h.holiday) out.push({ dt, i, ...h }); }
+    return out;
+  }
+  const holidayHours = (h) => (h.closed ? "Closed" : `${fmt(h.o)} – ${fmt(h.c)}`);
+
   function renderHours() {
-    const { day, mins } = storeNow();
-    const [o, c] = HOURS[day];
-    let open = mins >= o && mins < c, text;
-    if (open) text = c - mins <= 45 ? `Closing soon · ${fmt(c)}` : `Open now · until ${fmt(c)}`;
-    else if (mins < o) text = `Closed · opens ${fmt(o)}`;
-    else { const n = (day + 1) % 7; text = `Closed · opens ${n === 0 ? "Sun" : "tomorrow"} ${fmt(HOURS[n][0])}`; }
+    const { date, mins } = storeNow(), today = hoursOn(date);
+    const open = !today.closed && mins >= today.o && mins < today.c;
+    let text;
+    if (open) {
+      const why = today.holiday ? `${today.holiday.name} hours` : "Open now";
+      text = today.c - mins <= 45 ? `Closing soon · ${fmt(today.c)}` : `${why} · until ${fmt(today.c)}`;
+    } else if (!today.closed && mins < today.o) {
+      text = `Closed · opens ${fmt(today.o)}`;
+    } else {
+      let i = 1, next = hoursOn(addDays(date, 1));
+      while (next.closed && i < 14) next = hoursOn(addDays(date, ++i));
+      const when = i === 1 ? "tomorrow" : DAYS[addDays(date, i).getUTCDay()].slice(0, 3);
+      text = `${today.closed && today.holiday ? `Closed for ${today.holiday.name}` : "Closed"} · opens ${when} ${fmt(next.o)}`;
+    }
     $$("[data-status]").forEach((el) => {
       el.classList.toggle("is-open", open); el.classList.toggle("is-closed", !open);
       $("[data-status-text]", el).textContent = text;
     });
-    const order = [1, 2, 3, 4, 5, 6, 0];
-    $("[data-hours]").innerHTML = order.map((d) =>
-      `<li class="${d === day ? "is-today" : ""}"><span>${DAYS[d]}${d === day ? " · Today" : ""}</span><span>${fmt(HOURS[d][0])} – ${fmt(HOURS[d][1])}</span></li>`).join("");
+    // Next 7 days starting today, with holidays applied
+    $("[data-hours]").innerHTML = Array.from({ length: 7 }, (_, i) => {
+      const dt = addDays(date, i), h = hoursOn(dt), name = DAYS[dt.getUTCDay()];
+      const label = h.holiday ? `${name} · ${esc(h.holiday.name)}` : i === 0 ? `${name} · Today` : name;
+      return `<li class="${i === 0 ? "is-today" : ""} ${h.holiday ? "is-holiday" : ""}"><span>${label}</span><span>${holidayHours(h)}</span></li>`;
+    }).join("");
+    // Upcoming holidays (next ~5 months)
+    const box = $("[data-holidays]");
+    if (box) {
+      const up = upcomingHolidays(date, 150).slice(0, 4);
+      box.hidden = !up.length;
+      $("ul", box).innerHTML = up.map((h) =>
+        `<li><span><b>${esc(h.holiday.name)}</b><small>${h.i === 0 ? "Today" : shortDate(h.dt)}</small></span><span>${holidayHours(h)}</span></li>`).join("");
+    }
   }
   renderHours(); setInterval(renderHours, 60000);
+
+  // Holiday heads-up in the announcement bar (within 10 days)
+  {
+    const soon = upcomingHolidays(storeNow().date, 10)[0], track = $(".promo__track");
+    if (soon && track) {
+      const when = soon.i === 0 ? "today" : soon.i === 1 ? "tomorrow" : shortDate(soon.dt);
+      const msg = soon.closed ? `📅 Closed ${when} for ${soon.holiday.name}` : `📅 ${soon.holiday.name} hours ${when}: ${holidayHours(soon)}`;
+      track.insertAdjacentHTML("afterbegin", `<span><strong>${esc(msg)}</strong></span>`);
+    }
+  }
+
+  /* ---------- Marquees: duplicate content for a seamless loop ---------- */
+  $$("[data-marquee]").forEach((t) => { t.innerHTML += t.innerHTML; });
 
   /* ---------- Categories (bento grid) ---------- */
   const FEATURE = { braid: "00df66_02ce340f355345eaa3c3fff05d2538d2~mv2.jpg" }; // model shot from the current homepage
