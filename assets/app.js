@@ -1,6 +1,5 @@
 /* Cool Beauty Supply — dev redesign */
 (() => {
-  const SHOP = "https://www.coolbeautysupply.org/";
   const data = window.CBS || { cats: [], products: [], brands: [] };
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -137,19 +136,19 @@
   if (catsEl) catsEl.innerHTML = cats.map((c) => {
     const count = c.count ? `${c.count} ${c.unit || "items"}` : "Shop now";
     if (c.key === "products") {
-      return `<a class="cat cat--type cat--wide reveal" href="${SHOP + c.url}">${arrow}
-        <span class="cat__big">${c.count}</span><span class="cat__name">Hair care brands, A–Z</span>
+      return `<a class="cat cat--type cat--wide reveal" href="/brands/">${arrow}
+        <span class="cat__big">${c.brands || c.count}</span><span class="cat__name">Hair care brands, A–Z</span>
         <span class="cat__count">Shampoo, edge control, gels, oils, color & more</span></a>`;
     }
     const feature = FEATURE[c.key];
     const cls = feature ? "cat cat--feature" : c.key === "lashes" ? "cat cat--wide" : "cat";
     const img = feature ? media(feature, 800, 800, "fill") : c.cover ? media(c.cover, 420, 420) : "";
-    return `<a class="${cls} reveal" href="${SHOP + c.url}">${arrow}
+    return `<a class="${cls} reveal" href="/shop/${c.key}/">${arrow}
       ${img ? `<img src="${img}" alt="" loading="lazy" decoding="async">` : ""}
       <span class="cat__name">${esc(c.name)}</span><span class="cat__count">${count}</span></a>`;
   }).join("");
   const footCats = $("[data-footer-cats]");
-  if (footCats) footCats.innerHTML = cats.map((c) => `<li><a href="${SHOP + c.url}">${esc(c.name)}</a></li>`).join("");
+  if (footCats) footCats.innerHTML = cats.map((c) => `<li><a href="/shop/${c.key}/">${esc(c.name)}</a></li>`).join("");
 
   /* ---------- Product browser (home page only) ---------- */
   if ($("[data-grid]")) {
@@ -177,18 +176,18 @@
   function renderGrid() {
     const list = filtered(), slice = list.slice(0, state.shown);
     grid.innerHTML = slice.length ? slice.map((p, i) => `
-      <a class="card" href="${SHOP}product-page/${p.u}" style="animation-delay:${Math.min(i % PAGE, 12) * 30}ms">
+      <a class="card" href="/product/${p.u}/" style="animation-delay:${Math.min(i % PAGE, 12) * 30}ms">
         <div class="card__img">${p.s ? "" : `<span class="card__tag">Sold out online</span>`}
           <img src="${media(p.i, 400, 400)}" alt="" loading="lazy" decoding="async" width="400" height="400"></div>
         <div class="card__body"><span class="card__name">${esc(p.n)}</span>
-          <div class="card__foot"><span class="card__price">${esc(p.p)}</span><span class="card__buy">Buy <span aria-hidden="true">→</span></span></div></div>
+          <div class="card__foot"><span class="card__price">${esc(p.p)}</span><span class="card__buy">View <span aria-hidden="true">→</span></span></div></div>
       </a>`).join("")
       : `<div class="empty"><strong>Nothing online matches “${esc(state.q)}”.</strong><br>We carry thousands more items in the store. Call <a href="tel:+18122349092">(812) 234-9092</a> to check.</div>`;
     more.hidden = list.length <= state.shown;
     const cat = state.cat !== "all" && data.cats.find((c) => c.key === state.cat);
     note.innerHTML = state.q
       ? `${list.length} result${list.length === 1 ? "" : "s"} for “${esc(state.q)}”`
-      : cat ? `A sample of ${esc(cat.name)}. <a href="${SHOP + cat.url}">See all${cat.count ? ` ${cat.count}` : ""} in the shop →</a>` : "";
+      : cat ? `${esc(cat.name)}. <a href="/shop/${cat.key}/">See all ${cat.count} on their own page →</a>` : "";
   }
   $("[data-chips]").addEventListener("click", (e) => {
     const b = e.target.closest(".chip"); if (!b) return;
@@ -213,7 +212,7 @@
     const groups = {};
     list.forEach((b) => { const L = /[a-z]/i.test(b.n[0]) ? b.n[0].toUpperCase() : "#"; (groups[L] ||= []).push(b); });
     brandsEl.innerHTML = list.length ? Object.entries(groups).map(([L, bs]) =>
-      `<div class="brands__letter"><h3>${L}</h3>${bs.map((b) => `<a href="${SHOP + b.u}">${esc(b.n)}</a>`).join("")}</div>`).join("")
+      `<div class="brands__letter"><h3>${L}</h3>${bs.map((b) => `<a href="/brands/${b.u}/">${esc(b.n)}</a>`).join("")}</div>`).join("")
       : `<p class="empty">No brand matches “${esc(q)}” online. Ask us, since we may have it in the store.</p>`;
   }
   brandToggle.addEventListener("click", () => {
@@ -228,6 +227,57 @@
   });
   renderBrands();
   }
+
+  /* ---------- Department / brand product lists: search, filter, sort ---------- */
+  $$("[data-list]").forEach((root) => {
+    const grid = $("[data-list-grid]", root);
+    if (!grid) return;
+    const cards = $$(".card", grid), original = cards.slice();
+    const note = $("[data-list-note]", root), empty = $("[data-list-empty]", root);
+    const st = { q: "", sub: "", sort: "" };
+    const apply = () => {
+      const words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      cards.forEach((c) => {
+        const ok = (!st.sub || c.dataset.sub === st.sub) && words.every((w) => c.dataset.name.includes(w));
+        c.hidden = !ok; if (ok) shown++;
+      });
+      const sorted = st.sort === "low" ? cards.slice().sort((a, b) => a.dataset.price - b.dataset.price)
+        : st.sort === "high" ? cards.slice().sort((a, b) => b.dataset.price - a.dataset.price)
+        : st.sort === "az" ? cards.slice().sort((a, b) => a.dataset.name.localeCompare(b.dataset.name))
+        : original;
+      sorted.forEach((c) => grid.appendChild(c));
+      if (note) note.textContent = `${shown} item${shown === 1 ? "" : "s"}${st.q ? ` matching “${st.q}”` : ""}`;
+      if (empty) empty.hidden = shown > 0;
+    };
+    const search = $("[data-list-search]", root), sort = $("[data-list-sort]", root);
+    let tm;
+    if (search) search.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => { st.q = search.value.trim(); apply(); }, 100); });
+    if (sort) sort.addEventListener("change", () => { st.sort = sort.value; apply(); });
+    root.addEventListener("click", (ev) => {
+      const chip = ev.target.closest(".chip[data-filter]"); if (!chip) return;
+      $$(".chip[data-filter]", root).forEach((c) => c.setAttribute("aria-selected", c === chip));
+      st.sub = chip.dataset.filter; apply();
+    });
+  });
+
+  /* ---------- Brand directory filter (/brands/) ---------- */
+  const brandFilter = $("[data-brand-filter]");
+  if (brandFilter) brandFilter.addEventListener("input", () => {
+    const q = brandFilter.value.trim().toLowerCase();
+    $$(".brands--page .brands__letter").forEach((g) => {
+      let any = false;
+      $$("a[data-brand]", g).forEach((a) => { const ok = a.dataset.brand.includes(q); a.hidden = !ok; any ||= ok; });
+      g.hidden = !any;
+    });
+  });
+
+  /* ---------- Product photo gallery ---------- */
+  const galleryMain = $("[data-gallery-main]");
+  if (galleryMain) $$("[data-gallery-thumb]").forEach((b) => b.addEventListener("click", () => {
+    galleryMain.src = b.dataset.galleryThumb;
+    $$("[data-gallery-thumb]").forEach((x) => x.toggleAttribute("aria-current", x === b));
+  }));
 
   /* ---------- Reveal on scroll ---------- */
   const io = "IntersectionObserver" in window && new IntersectionObserver((entries) => {
